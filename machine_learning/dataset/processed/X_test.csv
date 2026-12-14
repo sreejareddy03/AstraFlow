@@ -1,0 +1,3001 @@
+Department,Task_Type,Priority,Workload,Complexity,Dependencies,Resource_Availability,Planned_Duration_Days
+Operations,Development,Critical,4,5,0,1,16
+Sales,Customer Request,Medium,4,5,0,1,24
+Sales,Data Entry,Low,2,1,5,4,14
+Administration,Reporting,High,5,2,4,1,28
+Sales,Planning,Low,1,5,3,4,11
+HR,Customer Request,Critical,1,2,0,3,20
+HR,Data Entry,Medium,1,5,4,4,14
+Sales,Approval,Low,5,5,1,4,4
+Sales,Review,High,5,1,0,1,12
+Customer Support,Review,Medium,4,5,5,3,20
+IT,Data Entry,Medium,1,4,0,5,17
+Operations,Maintenance,Low,3,4,1,3,19
+Finance,Testing,Low,4,4,0,5,2
+Marketing,Testing,High,2,2,5,2,15
+HR,Customer Request,Medium,3,2,2,4,14
+Sales,Documentation,Low,1,4,5,3,20
+Administration,Data Entry,High,1,2,5,1,30
+Marketing,Data Entry,High,2,2,2,5,21
+IT,Maintenance,Critical,2,2,1,5,30
+Administration,Maintenance,Critical,3,4,3,5,12
+IT,Reporting,High,4,3,3,3,11
+HR,Reporting,High,1,2,0,3,12
+Finance,Reporting,Low,2,5,2,4,18
+Marketing,Planning,Critical,5,5,3,2,12
+Marketing,Data Entry,High,3,4,4,2,23
+Administration,Data Entry,High,5,5,1,5,14
+Operations,Testing,Critical,2,1,5,5,17
+IT,Customer Request,High,3,2,3,4,23
+Marketing,Customer Request,Medium,2,4,3,1,22
+Administration,Maintenance,Medium,2,2,4,5,23
+Sales,Approval,High,3,4,0,4,11
+Customer Support,Planning,Medium,1,5,4,1,29
+Marketing,Approval,Critical,4,5,2,1,15
+Administration,Testing,Low,3,2,0,4,23
+Sales,Data Entry,Low,2,5,0,1,20
+Sales,Development,Medium,3,5,1,4,10
+Operations,Reporting,High,2,1,5,2,17
+Operations,Data Entry,Medium,5,2,3,2,19
+Operations,Reporting,High,2,1,3,3,3
+Sales,Planning,High,4,4,0,1,19
+HR,Testing,Critical,3,1,4,2,4
+Administration,Planning,Low,3,3,5,3,15
+IT,Planning,Low,4,1,3,1,27
+HR,Planning,Critical,5,2,3,5,15
+Operations,Planning,Low,3,2,2,5,30
+Operations,Documentation,Critical,2,2,4,4,26
+Marketing,Review,Medium,5,4,4,4,22
+Sales,Documentation,Low,3,4,0,3,28
+Customer Support,Data Entry,Low,4,1,5,5,17
+Marketing,Testing,Critical,5,5,2,5,4
+Marketing,Customer Request,High,2,1,2,3,23
+Sales,Planning,Low,5,5,1,2,27
+Finance,Planning,Critical,3,2,4,4,25
+HR,Documentation,Low,4,5,3,3,22
+Administration,Approval,Medium,3,3,3,3,27
+Customer Support,Planning,Medium,5,3,5,1,15
+Customer Support,Customer Request,Critical,4,2,4,5,4
+Marketing,Maintenance,Critical,2,4,0,3,17
+Operations,Development,Low,3,1,3,5,8
+Administration,Planning,Critical,5,1,3,1,19
+Finance,Testing,High,1,1,1,3,30
+Operations,Reporting,Low,2,3,3,1,21
+HR,Reporting,Critical,4,5,3,2,9
+Sales,Approval,High,2,2,0,3,12
+Administration,Planning,Low,4,2,3,4,6
+HR,Data Entry,Critical,1,5,0,5,22
+HR,Data Entry,Critical,5,5,1,3,25
+Finance,Approval,High,2,4,0,1,23
+Customer Support,Approval,High,5,2,5,1,14
+Customer Support,Testing,Medium,2,5,5,5,5
+Finance,Testing,Critical,5,4,5,5,15
+Sales,Development,Low,1,2,1,2,3
+Customer Support,Testing,Medium,1,5,4,2,5
+IT,Testing,High,3,3,2,3,29
+IT,Approval,High,1,5,5,3,15
+Operations,Approval,High,3,1,3,4,20
+IT,Development,Critical,1,4,3,5,13
+Administration,Testing,High,1,3,4,1,2
+HR,Development,Medium,5,2,3,5,19
+Administration,Maintenance,High,1,5,1,1,11
+Finance,Customer Request,Low,4,5,0,1,20
+HR,Documentation,Critical,3,5,4,2,23
+IT,Planning,Critical,1,5,0,5,19
+Finance,Reporting,Critical,1,4,2,4,27
+Administration,Approval,High,2,2,5,3,20
+Finance,Planning,Medium,3,1,3,3,29
+Finance,Data Entry,Medium,4,4,4,5,18
+HR,Data Entry,Low,2,2,0,1,2
+Customer Support,Development,Critical,2,3,3,1,12
+Customer Support,Approval,Low,2,1,4,2,2
+Marketing,Documentation,Medium,1,4,1,5,7
+Customer Support,Planning,High,2,5,4,4,12
+Sales,Reporting,Critical,5,2,3,1,22
+Operations,Data Entry,High,5,1,5,3,3
+Administration,Customer Request,High,3,1,0,5,10
+Administration,Customer Request,Medium,3,1,5,2,18
+Administration,Planning,High,1,2,5,1,21
+IT,Planning,Critical,3,5,4,3,23
+Administration,Maintenance,Medium,3,4,2,3,8
+Operations,Data Entry,Critical,4,2,2,4,18
+Marketing,Maintenance,High,4,1,5,1,18
+IT,Reporting,High,5,4,4,5,4
+IT,Reporting,Low,1,2,4,4,15
+Operations,Review,High,5,3,0,1,22
+Administration,Maintenance,Medium,1,1,1,1,3
+HR,Documentation,Low,2,3,3,5,6
+Operations,Maintenance,Critical,1,4,2,1,11
+Administration,Development,Critical,4,2,2,3,30
+Marketing,Documentation,Low,4,4,0,3,25
+Finance,Maintenance,High,1,5,2,5,14
+Operations,Data Entry,High,4,4,0,1,16
+IT,Maintenance,High,1,5,2,3,6
+Finance,Reporting,Low,4,5,1,1,25
+Operations,Approval,High,3,3,3,4,28
+Marketing,Development,High,3,4,5,3,11
+IT,Testing,Low,3,5,0,5,5
+Administration,Maintenance,Low,1,4,1,5,24
+IT,Testing,Low,2,3,0,3,16
+IT,Customer Request,High,1,3,5,3,4
+Marketing,Reporting,Medium,4,1,3,1,16
+Customer Support,Maintenance,Medium,2,5,0,4,24
+Customer Support,Development,High,5,5,1,1,19
+Administration,Development,Critical,1,4,0,5,17
+IT,Reporting,High,3,5,3,4,5
+Customer Support,Documentation,Low,4,5,4,2,20
+Sales,Approval,High,3,4,2,1,5
+Finance,Testing,High,4,4,4,5,23
+Administration,Review,Medium,4,2,1,3,12
+Customer Support,Data Entry,High,4,5,3,5,30
+IT,Documentation,Medium,3,4,4,3,13
+Customer Support,Planning,Low,2,2,2,3,26
+Administration,Planning,Medium,1,1,2,5,6
+Customer Support,Reporting,Medium,5,5,1,1,23
+Customer Support,Development,Low,1,1,5,4,9
+Administration,Customer Request,Low,1,1,4,3,19
+IT,Approval,Critical,4,1,0,2,23
+Operations,Planning,Low,3,2,4,3,25
+Finance,Documentation,Low,2,1,0,4,18
+Administration,Development,High,1,3,1,3,17
+Customer Support,Review,Critical,2,5,4,2,30
+Customer Support,Approval,Critical,2,2,2,5,4
+Operations,Development,Low,2,2,5,5,17
+Finance,Testing,Critical,2,2,1,3,5
+Sales,Data Entry,Medium,3,5,1,4,20
+Sales,Customer Request,High,2,2,5,3,27
+Operations,Review,Medium,3,4,5,3,6
+HR,Data Entry,High,3,4,3,2,2
+Operations,Development,High,2,3,3,4,5
+Customer Support,Planning,High,3,1,5,5,10
+HR,Documentation,Medium,3,3,1,1,4
+Marketing,Planning,Medium,3,4,0,5,20
+Sales,Documentation,Low,2,1,3,3,2
+Operations,Review,Low,3,3,2,2,20
+Customer Support,Planning,Low,2,5,1,3,2
+IT,Maintenance,High,1,4,0,5,12
+Customer Support,Testing,High,4,1,3,3,11
+Operations,Testing,Critical,1,1,4,3,26
+Customer Support,Maintenance,Low,1,5,4,2,5
+HR,Customer Request,Critical,3,5,3,3,17
+IT,Development,Low,1,1,0,3,4
+Operations,Reporting,Low,3,4,0,5,7
+Operations,Approval,Medium,1,4,4,3,19
+Sales,Reporting,High,4,1,3,3,12
+Finance,Approval,Critical,1,1,1,2,16
+Marketing,Data Entry,Low,2,2,3,2,25
+HR,Maintenance,High,2,3,3,2,18
+Operations,Customer Request,Medium,2,2,1,3,29
+Administration,Data Entry,High,5,1,1,5,2
+Customer Support,Development,High,1,3,2,1,15
+HR,Planning,Critical,4,5,5,5,9
+Sales,Maintenance,High,1,5,1,4,4
+IT,Development,High,3,3,3,2,10
+Customer Support,Maintenance,Low,1,5,3,4,24
+Administration,Maintenance,Critical,3,1,1,2,23
+Sales,Customer Request,Low,3,1,2,4,4
+Operations,Reporting,Medium,4,5,3,1,3
+Operations,Documentation,High,2,5,1,3,27
+Sales,Testing,High,5,1,5,3,26
+Operations,Documentation,High,5,1,5,4,30
+Administration,Planning,Low,5,3,5,5,2
+Marketing,Review,Medium,1,3,3,2,23
+IT,Maintenance,Critical,4,4,3,1,19
+IT,Planning,Medium,5,4,3,4,9
+IT,Review,Low,3,2,4,5,4
+HR,Maintenance,Critical,2,5,4,4,24
+Customer Support,Approval,Critical,4,4,5,4,15
+Finance,Documentation,Critical,4,2,5,4,13
+IT,Testing,Low,4,4,2,1,21
+Marketing,Approval,Medium,4,4,2,2,2
+Operations,Reporting,High,1,1,3,4,18
+IT,Testing,Low,5,2,3,2,14
+Sales,Documentation,Critical,5,5,0,4,24
+Marketing,Maintenance,Medium,3,2,4,1,27
+Marketing,Reporting,Medium,3,1,0,2,20
+Sales,Documentation,Critical,2,5,5,1,23
+Finance,Development,Medium,2,1,0,4,17
+Finance,Data Entry,Low,4,3,4,1,14
+Administration,Maintenance,High,3,4,2,5,6
+HR,Review,Medium,4,3,5,4,17
+Sales,Approval,High,4,2,1,2,3
+Marketing,Reporting,High,3,4,3,3,27
+Sales,Testing,Critical,5,4,2,5,27
+Sales,Approval,Medium,2,3,3,2,26
+Operations,Maintenance,Low,3,1,5,5,25
+Operations,Reporting,High,1,3,1,5,13
+IT,Review,High,2,2,3,4,27
+HR,Maintenance,Critical,2,1,4,3,13
+Sales,Customer Request,Critical,2,1,1,4,28
+Operations,Testing,Low,4,4,2,1,14
+Operations,Customer Request,Critical,2,3,5,2,21
+Operations,Data Entry,Medium,2,3,1,5,13
+HR,Planning,Critical,2,1,1,5,18
+HR,Approval,Low,2,5,0,1,7
+Finance,Planning,Low,4,5,3,3,11
+Operations,Maintenance,Medium,1,5,5,2,29
+Sales,Reporting,Medium,1,4,4,1,22
+HR,Maintenance,Critical,2,4,5,1,29
+Customer Support,Data Entry,Low,4,4,3,1,13
+Finance,Maintenance,High,3,5,2,5,25
+Marketing,Customer Request,High,4,5,5,4,9
+HR,Documentation,High,4,3,0,5,27
+Finance,Development,Medium,3,5,3,2,10
+Finance,Data Entry,Low,4,4,5,4,4
+Finance,Planning,Low,4,1,4,3,29
+Sales,Data Entry,Low,5,3,4,4,8
+Marketing,Customer Request,Critical,1,4,3,3,12
+Customer Support,Planning,Low,5,4,3,4,9
+Sales,Reporting,Critical,2,4,0,1,19
+Operations,Reporting,Low,5,2,5,1,11
+HR,Reporting,High,2,4,4,5,30
+Customer Support,Documentation,Medium,4,2,2,1,3
+IT,Review,Low,2,3,5,4,8
+HR,Review,High,3,5,5,5,22
+HR,Maintenance,High,2,3,2,3,19
+Marketing,Data Entry,High,2,5,0,1,27
+IT,Testing,High,1,1,5,1,17
+Administration,Reporting,Critical,5,1,2,2,20
+IT,Planning,Critical,1,3,5,4,27
+Operations,Documentation,Critical,1,2,4,1,24
+Sales,Maintenance,Low,4,4,3,3,8
+HR,Reporting,High,2,5,0,1,28
+Finance,Development,Medium,3,5,4,3,6
+HR,Data Entry,Medium,2,1,4,2,24
+HR,Testing,Low,3,3,4,5,29
+IT,Planning,High,5,3,4,5,7
+IT,Review,High,3,4,4,2,2
+Sales,Approval,Medium,4,3,1,2,14
+Sales,Maintenance,Medium,1,4,5,1,8
+IT,Customer Request,Low,3,4,5,2,26
+Sales,Maintenance,Critical,3,4,5,3,22
+HR,Development,Medium,1,5,1,3,3
+Sales,Development,Critical,5,1,1,2,6
+IT,Reporting,Medium,3,2,2,3,22
+Operations,Maintenance,Critical,5,4,5,3,29
+Operations,Data Entry,High,4,5,2,3,2
+Administration,Customer Request,Low,2,2,4,2,18
+Customer Support,Maintenance,Medium,2,3,5,3,12
+Customer Support,Approval,Critical,4,1,0,5,16
+IT,Planning,Low,1,4,5,2,30
+Finance,Review,Critical,3,2,4,2,11
+Operations,Approval,Low,2,3,0,4,18
+Administration,Maintenance,Low,4,4,1,2,10
+Finance,Approval,Medium,5,2,2,2,26
+Administration,Planning,Low,5,5,0,5,21
+HR,Review,High,1,2,5,3,10
+IT,Testing,Critical,3,3,5,2,30
+Administration,Planning,Medium,4,3,1,1,23
+Finance,Maintenance,Low,3,4,2,5,26
+HR,Maintenance,Low,4,4,3,5,11
+Sales,Approval,Medium,1,2,5,5,6
+Operations,Customer Request,Medium,3,2,5,5,21
+Marketing,Customer Request,High,4,3,0,1,7
+IT,Reporting,Medium,5,4,1,1,4
+Operations,Maintenance,Critical,2,5,1,5,21
+Customer Support,Customer Request,Critical,4,1,1,4,12
+Marketing,Planning,High,1,2,5,5,24
+Sales,Review,Low,2,5,2,4,18
+Marketing,Maintenance,Critical,3,4,2,1,14
+HR,Testing,High,1,2,4,5,28
+IT,Approval,High,3,5,1,1,17
+Administration,Documentation,Critical,2,1,5,5,11
+Customer Support,Maintenance,High,2,3,3,4,25
+Customer Support,Maintenance,Critical,5,3,4,3,8
+Administration,Review,High,1,2,3,1,30
+Operations,Customer Request,Critical,4,1,2,2,12
+IT,Development,Low,4,2,0,3,4
+Operations,Testing,Critical,3,3,4,2,17
+Finance,Testing,High,2,1,1,2,23
+Sales,Approval,Medium,5,3,5,1,17
+IT,Documentation,Medium,1,1,3,2,8
+Sales,Reporting,High,2,4,0,1,5
+Sales,Documentation,Critical,1,3,4,4,10
+IT,Development,High,4,2,5,1,9
+IT,Reporting,High,5,5,5,2,25
+IT,Documentation,Low,5,3,2,2,16
+Operations,Development,Medium,2,5,1,3,9
+HR,Documentation,Medium,3,3,2,1,21
+Administration,Testing,Critical,3,2,3,1,17
+Sales,Data Entry,Critical,1,5,2,4,14
+HR,Approval,Critical,4,5,2,1,26
+HR,Development,High,3,3,4,5,9
+Marketing,Approval,Critical,3,5,1,1,28
+Finance,Approval,Critical,5,3,5,3,21
+Sales,Documentation,Critical,1,3,5,5,15
+Finance,Reporting,High,5,2,5,1,27
+Administration,Maintenance,Low,4,4,4,1,21
+HR,Testing,High,3,5,5,1,2
+IT,Customer Request,Critical,3,1,1,1,15
+Operations,Customer Request,Critical,1,3,5,5,7
+IT,Data Entry,Medium,5,4,0,4,6
+Marketing,Planning,Medium,4,5,3,3,30
+Sales,Planning,Low,1,2,2,1,20
+Operations,Maintenance,Medium,2,4,5,3,13
+HR,Customer Request,High,5,4,0,4,13
+Operations,Testing,High,2,1,5,5,3
+Operations,Reporting,Critical,5,1,1,3,21
+Operations,Planning,Critical,3,5,5,3,28
+HR,Customer Request,Critical,5,3,0,1,21
+HR,Development,Medium,3,1,3,5,19
+Marketing,Customer Request,High,4,4,4,1,18
+Customer Support,Customer Request,Medium,3,5,0,3,10
+Operations,Development,High,2,3,1,4,21
+HR,Data Entry,Critical,4,5,3,2,21
+Administration,Testing,Medium,5,2,5,1,11
+Administration,Review,Medium,1,2,0,4,30
+Finance,Reporting,Low,4,5,0,2,17
+Customer Support,Review,Low,4,1,4,4,8
+IT,Development,Low,4,4,0,3,30
+Administration,Customer Request,Medium,5,1,2,3,12
+Customer Support,Documentation,Medium,5,1,1,5,25
+Customer Support,Planning,Critical,3,3,3,4,9
+Marketing,Testing,Medium,4,1,3,4,25
+Finance,Planning,Medium,5,3,0,4,11
+Sales,Customer Request,High,1,5,2,4,30
+Administration,Approval,Critical,3,4,3,3,3
+HR,Customer Request,High,4,5,2,1,4
+IT,Customer Request,High,5,5,0,5,18
+Sales,Approval,High,1,3,4,1,28
+HR,Review,High,5,5,0,3,11
+Marketing,Approval,Medium,1,2,0,2,3
+Sales,Documentation,High,2,5,3,5,25
+Finance,Maintenance,Medium,3,1,2,3,2
+Operations,Planning,Critical,4,2,2,2,25
+HR,Data Entry,High,2,2,0,5,4
+Operations,Review,Low,4,2,1,4,21
+Operations,Documentation,Medium,5,1,5,3,10
+Sales,Approval,Critical,2,3,0,5,8
+IT,Development,High,3,2,0,1,9
+Finance,Maintenance,Critical,3,2,2,4,12
+IT,Documentation,Low,4,2,1,2,5
+HR,Review,High,3,3,5,4,23
+Customer Support,Review,High,5,1,3,3,6
+Customer Support,Review,Medium,1,4,0,2,7
+Marketing,Reporting,High,1,1,5,4,12
+Administration,Development,High,2,5,5,2,24
+Sales,Data Entry,Low,5,3,3,1,2
+Administration,Maintenance,Low,5,3,0,4,11
+HR,Review,Low,5,1,0,3,4
+IT,Planning,Critical,3,2,4,3,4
+IT,Maintenance,High,3,5,4,2,22
+Administration,Planning,Low,3,3,1,5,29
+Finance,Approval,High,1,4,4,5,8
+IT,Documentation,Low,1,2,4,1,25
+Finance,Reporting,High,2,2,0,5,22
+Administration,Approval,Medium,5,1,0,4,28
+IT,Planning,Medium,3,5,4,2,17
+Customer Support,Data Entry,High,5,5,4,5,12
+Marketing,Documentation,Low,3,1,4,1,25
+HR,Maintenance,Low,4,1,5,2,26
+Operations,Data Entry,Medium,2,4,0,3,9
+Administration,Planning,Low,2,2,0,3,20
+Customer Support,Maintenance,Critical,1,3,3,3,16
+Marketing,Customer Request,Medium,5,5,4,1,19
+Administration,Development,High,5,5,3,3,11
+Sales,Data Entry,Low,1,2,1,1,23
+Administration,Maintenance,Critical,3,5,0,2,23
+Customer Support,Testing,High,4,2,5,3,16
+Marketing,Planning,Medium,3,3,1,3,18
+Customer Support,Customer Request,High,4,5,1,3,12
+Sales,Customer Request,Critical,2,1,4,2,13
+Customer Support,Testing,Critical,5,4,0,2,25
+Marketing,Approval,High,2,1,2,3,8
+Marketing,Planning,Low,5,2,5,4,14
+Administration,Data Entry,Medium,3,5,5,2,15
+Marketing,Approval,High,2,4,0,2,10
+Finance,Testing,High,4,3,2,1,9
+Sales,Approval,Critical,5,4,2,5,16
+Finance,Reporting,Medium,5,3,2,2,25
+Sales,Maintenance,Medium,1,5,1,4,24
+Marketing,Planning,Low,3,2,1,1,30
+Customer Support,Reporting,Medium,5,1,5,4,13
+Administration,Review,Medium,1,5,4,5,8
+Marketing,Development,High,3,5,1,4,18
+Marketing,Development,Critical,4,3,2,3,9
+Marketing,Approval,Medium,3,4,3,4,24
+Operations,Review,High,3,5,1,1,24
+Customer Support,Development,Critical,2,3,4,1,10
+HR,Planning,Low,5,3,2,1,20
+Administration,Customer Request,Low,5,3,4,3,29
+Customer Support,Review,Low,5,2,1,1,26
+Operations,Development,Medium,5,2,1,2,12
+Operations,Planning,Critical,5,1,4,2,18
+Marketing,Review,Medium,3,5,5,3,10
+IT,Reporting,High,2,3,4,3,26
+Marketing,Development,Critical,1,1,4,5,3
+Sales,Data Entry,High,5,3,1,3,19
+Operations,Maintenance,Medium,1,5,4,1,7
+Customer Support,Review,Medium,3,2,0,2,23
+Operations,Maintenance,Critical,1,3,3,3,5
+Administration,Testing,High,5,4,1,4,7
+Administration,Development,Critical,5,5,2,1,29
+IT,Documentation,Low,4,5,5,3,19
+Customer Support,Customer Request,High,5,1,2,2,7
+IT,Maintenance,Critical,5,2,2,1,20
+Finance,Reporting,Low,5,1,0,3,14
+Operations,Testing,Low,3,3,5,4,28
+IT,Approval,Low,1,1,5,1,4
+Sales,Testing,Medium,2,1,0,2,14
+Marketing,Customer Request,Low,4,1,4,4,12
+Finance,Testing,High,5,3,2,4,7
+Finance,Testing,Critical,5,2,4,2,21
+Marketing,Review,Critical,3,5,2,2,9
+Finance,Data Entry,Medium,5,4,4,2,17
+IT,Customer Request,High,1,3,5,4,3
+HR,Documentation,Critical,4,2,1,5,10
+Finance,Maintenance,Medium,1,3,5,5,17
+IT,Approval,High,5,2,1,4,22
+Finance,Maintenance,Low,2,1,2,1,22
+HR,Data Entry,High,1,1,0,3,17
+Sales,Reporting,Low,1,1,1,1,23
+HR,Testing,Low,1,3,5,4,5
+Administration,Reporting,High,3,4,2,2,27
+Finance,Review,Critical,1,2,2,5,27
+Administration,Review,Critical,2,2,5,1,7
+Marketing,Documentation,Low,1,5,0,5,27
+Marketing,Documentation,Critical,3,1,1,2,11
+Administration,Customer Request,Critical,2,5,1,2,29
+Administration,Planning,Low,5,4,4,1,21
+Operations,Approval,Critical,2,4,4,1,4
+Customer Support,Maintenance,Critical,3,4,3,4,20
+Marketing,Maintenance,High,3,1,1,5,20
+Finance,Planning,Low,2,2,4,5,28
+HR,Testing,Medium,1,3,5,3,18
+IT,Approval,Low,2,5,5,5,13
+IT,Testing,High,5,1,2,1,29
+Finance,Approval,Low,2,5,1,5,11
+IT,Documentation,High,1,2,3,3,26
+Operations,Reporting,Low,2,4,2,3,19
+Operations,Reporting,Medium,3,3,3,1,22
+Sales,Approval,Critical,4,1,2,5,29
+Marketing,Customer Request,Critical,1,4,0,4,4
+Customer Support,Approval,Low,5,3,3,5,23
+HR,Documentation,Low,5,2,2,5,21
+HR,Planning,Low,3,2,5,4,3
+Customer Support,Documentation,Low,2,2,4,4,23
+Customer Support,Customer Request,Critical,3,1,2,1,6
+Customer Support,Data Entry,High,5,5,3,4,18
+Marketing,Documentation,Critical,1,5,5,2,20
+Finance,Planning,High,2,5,4,5,4
+IT,Maintenance,Critical,1,1,1,3,18
+IT,Data Entry,Medium,4,2,2,1,18
+IT,Maintenance,Low,5,5,1,2,29
+Operations,Approval,High,2,4,2,3,25
+Operations,Reporting,Critical,3,1,5,5,30
+Finance,Customer Request,Critical,4,3,5,2,3
+Marketing,Reporting,Low,5,2,1,4,13
+HR,Maintenance,Low,1,4,3,3,19
+HR,Documentation,Critical,2,3,0,4,14
+Finance,Approval,Medium,4,1,2,3,23
+Customer Support,Customer Request,High,2,4,0,1,17
+Customer Support,Documentation,Medium,1,4,4,4,9
+Operations,Planning,High,5,3,3,5,30
+Finance,Development,Critical,3,3,5,1,10
+Customer Support,Approval,High,1,2,1,4,2
+Finance,Reporting,Low,4,3,5,4,25
+Finance,Maintenance,Medium,5,3,0,4,17
+Customer Support,Maintenance,High,2,2,0,3,11
+Finance,Approval,High,4,5,0,4,14
+Marketing,Customer Request,Low,1,4,0,1,5
+Marketing,Approval,Critical,3,4,1,5,2
+Operations,Planning,High,4,3,3,5,7
+Marketing,Documentation,High,2,2,2,4,2
+Customer Support,Approval,Critical,4,4,1,4,17
+IT,Customer Request,Low,1,5,3,3,3
+IT,Data Entry,Critical,2,4,1,4,2
+Sales,Testing,Medium,2,3,3,3,22
+Sales,Development,High,2,3,5,1,20
+Customer Support,Maintenance,Critical,4,1,0,3,11
+Sales,Reporting,High,5,1,0,3,3
+Administration,Documentation,Low,4,2,3,3,18
+Administration,Approval,Medium,2,4,4,1,23
+Sales,Data Entry,Medium,3,2,2,2,19
+Administration,Documentation,Critical,3,3,5,4,8
+Sales,Maintenance,Critical,5,3,0,5,28
+Marketing,Testing,Medium,3,2,2,1,5
+Finance,Customer Request,Critical,4,4,5,1,5
+Operations,Customer Request,High,5,1,2,3,16
+Administration,Documentation,High,4,2,1,4,19
+Finance,Development,Medium,5,3,1,3,29
+Operations,Planning,High,4,3,3,1,11
+IT,Development,High,3,5,5,5,13
+Customer Support,Approval,Critical,2,3,2,5,23
+Administration,Reporting,Medium,1,3,2,2,16
+Sales,Customer Request,Critical,2,5,0,2,4
+Sales,Reporting,Medium,5,5,4,5,19
+Administration,Approval,Medium,1,5,2,5,22
+Finance,Planning,Low,2,4,0,4,11
+Sales,Testing,Medium,3,4,5,3,16
+Administration,Development,Medium,5,1,5,3,24
+Sales,Review,Low,3,3,2,5,25
+Marketing,Customer Request,Critical,4,1,5,3,24
+IT,Customer Request,Medium,5,3,3,1,2
+Finance,Documentation,Medium,3,1,5,3,10
+Customer Support,Testing,Low,4,1,0,2,21
+Customer Support,Testing,Medium,1,4,3,3,29
+Finance,Approval,Low,5,1,0,1,5
+HR,Maintenance,Critical,2,2,5,3,20
+Finance,Maintenance,Low,2,1,1,4,8
+Customer Support,Documentation,Low,2,2,1,4,14
+Marketing,Documentation,Low,2,2,2,1,26
+Finance,Planning,Medium,4,5,0,5,20
+Marketing,Testing,Critical,1,3,0,4,4
+Customer Support,Data Entry,Medium,5,1,0,2,20
+Sales,Maintenance,Low,3,5,5,3,27
+IT,Planning,High,3,1,2,4,13
+HR,Planning,Critical,3,3,4,1,18
+Marketing,Reporting,Medium,3,4,2,5,12
+IT,Testing,Low,1,1,5,3,2
+Sales,Development,Critical,5,3,3,3,22
+Operations,Customer Request,High,1,2,0,5,5
+Marketing,Review,Medium,4,4,4,2,9
+Sales,Maintenance,Medium,1,1,0,2,8
+HR,Maintenance,Low,1,1,3,2,27
+Sales,Maintenance,Medium,5,3,4,1,21
+Administration,Testing,High,5,3,3,2,11
+Sales,Review,Low,3,4,4,3,14
+IT,Approval,Critical,5,2,1,5,27
+Sales,Testing,Low,2,1,2,2,14
+Marketing,Review,Medium,2,1,1,2,10
+HR,Development,Critical,4,2,1,2,28
+Sales,Documentation,Low,4,2,3,5,3
+Customer Support,Testing,Low,1,4,5,4,9
+Marketing,Maintenance,Low,3,2,4,3,29
+Administration,Planning,High,4,4,2,3,22
+Finance,Approval,High,1,1,4,2,23
+Operations,Reporting,Critical,3,5,2,1,6
+IT,Reporting,High,3,5,0,1,13
+Marketing,Documentation,Critical,2,3,0,3,26
+Sales,Reporting,High,3,4,5,1,6
+Customer Support,Development,Medium,2,3,1,2,11
+IT,Data Entry,Low,1,2,4,1,12
+IT,Reporting,Medium,1,5,5,4,22
+HR,Planning,Medium,5,1,1,3,12
+Operations,Maintenance,Low,3,5,0,4,25
+Customer Support,Customer Request,Medium,2,5,0,4,3
+Marketing,Data Entry,High,1,4,0,5,6
+HR,Maintenance,Medium,4,3,2,5,30
+Marketing,Documentation,Critical,3,5,2,1,3
+HR,Documentation,Medium,5,4,0,4,5
+Operations,Maintenance,Medium,4,5,0,4,16
+IT,Data Entry,Medium,5,1,4,3,2
+Operations,Customer Request,Critical,4,5,0,1,16
+Finance,Reporting,Critical,3,2,4,1,25
+Customer Support,Planning,High,4,5,3,2,20
+Customer Support,Development,Medium,1,5,3,4,14
+Administration,Development,Medium,1,5,0,1,21
+Administration,Data Entry,High,1,4,0,2,12
+Operations,Reporting,Medium,5,4,4,3,21
+Finance,Review,High,1,1,3,4,8
+Marketing,Development,High,5,2,3,2,22
+HR,Planning,Critical,5,1,5,3,17
+Sales,Customer Request,Critical,2,2,4,4,13
+IT,Approval,Medium,2,4,2,1,22
+HR,Testing,Critical,5,5,0,2,23
+Marketing,Documentation,Critical,4,1,0,4,11
+Operations,Testing,Low,1,2,5,2,27
+Administration,Maintenance,Low,5,2,3,1,10
+IT,Testing,Medium,3,1,5,1,16
+HR,Review,High,3,3,1,2,28
+Marketing,Approval,Critical,5,2,4,1,24
+HR,Documentation,Medium,1,2,3,3,2
+Marketing,Customer Request,High,2,3,1,4,14
+Customer Support,Testing,Medium,1,2,5,4,4
+HR,Review,Low,3,3,2,4,5
+Administration,Approval,High,3,4,3,5,23
+Administration,Documentation,Critical,1,1,5,3,27
+Administration,Development,High,3,4,4,2,28
+Customer Support,Maintenance,Medium,3,4,2,2,9
+Marketing,Maintenance,Critical,4,2,0,2,14
+Marketing,Documentation,Medium,4,3,4,2,2
+Administration,Documentation,Medium,4,1,2,5,21
+IT,Planning,Critical,1,2,1,1,14
+Operations,Review,High,1,3,3,1,17
+Finance,Development,Low,2,5,0,5,27
+Finance,Customer Request,Medium,3,2,4,5,29
+Customer Support,Testing,Low,5,2,1,4,30
+Sales,Customer Request,Low,4,2,2,1,21
+Customer Support,Development,Low,5,4,3,5,9
+Customer Support,Data Entry,Medium,1,2,4,4,28
+HR,Reporting,High,1,4,2,2,7
+Marketing,Reporting,Low,2,4,4,4,5
+IT,Customer Request,High,2,3,4,2,6
+Customer Support,Documentation,Low,4,1,2,5,24
+Sales,Approval,High,4,4,3,2,17
+Administration,Reporting,Critical,3,1,2,4,21
+HR,Planning,High,1,3,2,5,28
+Finance,Customer Request,Critical,3,2,4,1,5
+Marketing,Testing,High,4,2,1,4,29
+Operations,Approval,Critical,5,2,1,3,26
+Administration,Approval,Medium,3,1,0,2,30
+Operations,Approval,High,4,3,1,3,14
+Finance,Maintenance,Low,3,3,4,2,27
+Marketing,Maintenance,Critical,1,2,2,5,29
+Sales,Reporting,Low,4,1,4,5,8
+HR,Customer Request,Medium,3,4,5,5,21
+Operations,Data Entry,Critical,5,5,1,4,15
+Marketing,Reporting,Low,2,1,0,2,17
+HR,Reporting,Critical,1,1,3,2,21
+IT,Planning,High,3,4,2,2,11
+IT,Review,Medium,1,2,4,2,18
+Sales,Review,High,2,4,5,5,9
+Finance,Documentation,Low,2,1,5,3,20
+Sales,Approval,Critical,3,3,0,2,19
+Finance,Data Entry,Low,3,2,0,4,19
+Marketing,Customer Request,Critical,3,4,4,5,5
+Administration,Approval,Critical,3,5,0,1,6
+Finance,Customer Request,Low,4,3,2,3,16
+Sales,Testing,Low,4,3,2,2,20
+Administration,Data Entry,High,4,4,5,4,2
+Sales,Development,Low,2,5,2,1,29
+Customer Support,Data Entry,Medium,1,5,4,1,20
+Operations,Review,Critical,1,2,4,4,28
+Operations,Data Entry,Critical,4,2,2,2,13
+Sales,Approval,High,3,1,1,5,9
+Customer Support,Development,High,2,4,2,4,2
+Customer Support,Review,Medium,3,5,1,3,10
+Finance,Review,Medium,5,5,5,5,17
+Customer Support,Testing,Medium,5,2,0,5,8
+Administration,Planning,High,1,4,0,4,22
+Operations,Development,Low,2,5,5,2,2
+Marketing,Review,Low,5,2,2,1,20
+Sales,Testing,Low,5,5,2,1,18
+HR,Approval,Medium,5,2,3,5,18
+Administration,Documentation,Critical,3,3,0,3,16
+Marketing,Customer Request,High,4,4,0,1,12
+Marketing,Planning,Low,1,4,2,4,7
+HR,Planning,High,1,4,0,5,2
+Finance,Approval,High,4,2,3,2,5
+Finance,Data Entry,Low,4,1,1,1,22
+Administration,Review,Low,5,3,3,3,9
+Finance,Reporting,High,5,5,2,5,11
+IT,Development,High,2,5,3,1,17
+Operations,Customer Request,High,1,5,3,1,10
+Sales,Maintenance,High,3,4,4,4,26
+Finance,Approval,High,5,2,1,5,9
+Operations,Data Entry,Critical,1,3,3,5,27
+Operations,Planning,Low,4,1,0,4,20
+Administration,Reporting,High,5,3,2,5,12
+Sales,Documentation,Medium,2,1,3,5,30
+Sales,Testing,High,1,1,0,3,19
+HR,Data Entry,High,5,4,2,5,17
+IT,Planning,High,5,3,5,3,10
+Administration,Development,Medium,1,4,1,1,17
+Marketing,Approval,Critical,1,1,2,4,15
+Finance,Approval,High,3,5,4,5,13
+Administration,Review,Low,4,1,3,3,24
+Sales,Testing,Critical,4,3,0,4,18
+Operations,Customer Request,Medium,1,2,3,1,14
+HR,Documentation,Critical,5,2,1,2,16
+Marketing,Documentation,Critical,5,4,1,1,24
+Marketing,Customer Request,Critical,2,4,2,1,26
+IT,Reporting,Low,4,5,1,3,18
+Marketing,Testing,High,5,4,2,2,29
+Finance,Maintenance,Critical,3,1,4,2,26
+Customer Support,Testing,Low,2,2,2,2,25
+Finance,Testing,Medium,2,5,5,2,5
+Operations,Approval,Critical,1,1,0,4,15
+Customer Support,Planning,Low,3,4,0,2,7
+IT,Customer Request,Medium,5,2,0,5,27
+Finance,Review,Critical,3,2,3,3,4
+Marketing,Reporting,Medium,5,2,0,5,5
+Finance,Reporting,Low,5,2,2,3,22
+Sales,Documentation,Medium,4,2,2,3,19
+Sales,Maintenance,Low,2,2,0,4,26
+HR,Planning,High,3,4,3,2,8
+Administration,Development,Critical,4,5,2,5,30
+Finance,Development,Critical,2,2,3,4,16
+Administration,Customer Request,High,1,3,3,4,20
+Sales,Documentation,Medium,5,3,5,2,7
+Operations,Testing,High,4,3,2,2,11
+Customer Support,Data Entry,Low,4,3,3,2,28
+Customer Support,Reporting,Critical,1,3,4,5,4
+HR,Testing,Critical,1,5,2,5,30
+Sales,Data Entry,Low,5,5,3,4,16
+Operations,Development,Critical,1,4,2,3,5
+Sales,Customer Request,Low,3,4,4,4,4
+Administration,Reporting,High,4,5,4,2,23
+IT,Planning,Critical,5,2,2,2,28
+IT,Reporting,Low,4,4,2,4,29
+HR,Development,Medium,3,4,4,1,27
+IT,Maintenance,Critical,4,5,5,5,10
+Marketing,Planning,Low,1,1,2,3,8
+Marketing,Documentation,Low,1,4,4,1,20
+IT,Maintenance,Medium,3,3,2,2,12
+IT,Review,Critical,1,5,5,5,19
+Administration,Customer Request,High,5,1,4,3,24
+HR,Maintenance,Low,1,2,0,1,12
+HR,Customer Request,Critical,3,2,4,4,3
+Finance,Customer Request,Critical,4,4,2,4,14
+Customer Support,Development,Medium,1,4,0,5,29
+Finance,Customer Request,Critical,2,4,5,3,13
+Customer Support,Maintenance,Medium,2,5,0,4,24
+Finance,Data Entry,Low,3,5,2,1,9
+Sales,Data Entry,Critical,2,2,4,4,8
+Finance,Review,High,1,2,2,3,19
+IT,Approval,Medium,1,5,5,5,5
+IT,Documentation,Low,1,2,0,2,14
+Customer Support,Customer Request,Critical,1,5,0,5,9
+Marketing,Planning,Critical,4,4,2,4,7
+Marketing,Review,Medium,1,5,2,5,4
+IT,Development,Critical,4,2,1,1,21
+HR,Testing,Critical,2,2,4,5,6
+HR,Approval,High,4,4,1,4,28
+Marketing,Customer Request,Low,1,4,4,4,26
+Operations,Maintenance,Low,5,4,2,3,20
+Administration,Review,Low,2,3,1,1,11
+Sales,Development,Low,5,3,1,4,21
+Customer Support,Review,Medium,2,5,5,3,17
+Marketing,Development,Low,5,5,5,1,6
+Sales,Documentation,Medium,5,5,4,5,17
+Customer Support,Data Entry,Medium,5,2,1,4,24
+Customer Support,Review,Medium,1,1,1,1,8
+Sales,Planning,Low,4,4,3,5,22
+Operations,Reporting,Critical,5,3,3,1,13
+Administration,Customer Request,Medium,5,5,5,2,29
+Marketing,Approval,Medium,4,4,1,3,22
+Operations,Approval,Critical,1,3,5,5,22
+Finance,Approval,Critical,5,1,4,4,26
+Marketing,Testing,Low,2,4,5,1,9
+Administration,Review,High,3,1,2,4,3
+Marketing,Testing,Critical,1,3,4,5,8
+Finance,Approval,Medium,1,3,3,3,11
+Operations,Development,Critical,3,3,4,3,15
+Customer Support,Reporting,High,2,2,3,2,20
+HR,Documentation,Low,2,5,2,3,22
+Sales,Development,Medium,1,1,2,4,2
+IT,Development,High,3,4,1,5,7
+Marketing,Documentation,Medium,2,2,1,5,13
+HR,Approval,Low,4,1,4,4,25
+IT,Data Entry,Low,5,2,3,1,20
+IT,Documentation,Medium,2,1,5,5,6
+HR,Reporting,Low,3,2,0,3,21
+Finance,Development,High,3,4,0,4,26
+Sales,Reporting,High,1,1,5,2,11
+Operations,Planning,High,5,1,0,4,13
+Sales,Review,Low,5,5,4,2,23
+Finance,Testing,High,5,3,1,1,29
+Sales,Documentation,High,3,5,0,1,19
+Sales,Reporting,Medium,2,1,0,2,7
+Sales,Data Entry,High,5,2,1,2,17
+Finance,Development,Low,1,1,1,4,23
+Marketing,Testing,High,4,1,5,1,20
+Operations,Review,High,1,1,2,4,16
+Sales,Customer Request,Medium,2,3,1,5,29
+Sales,Development,High,1,3,5,3,30
+Operations,Reporting,Medium,1,4,3,2,11
+Customer Support,Customer Request,Critical,3,4,2,1,2
+Finance,Documentation,Low,4,5,2,4,23
+Operations,Reporting,Low,4,2,2,4,26
+Administration,Development,Critical,1,4,5,3,21
+Finance,Reporting,Medium,2,3,2,2,14
+Administration,Approval,Low,5,2,1,3,22
+Operations,Planning,High,1,1,2,1,30
+Sales,Development,Medium,1,5,1,4,3
+Sales,Testing,Critical,1,2,3,5,16
+Customer Support,Maintenance,Critical,5,3,1,4,15
+Marketing,Maintenance,Low,4,4,2,4,22
+Finance,Review,High,2,4,4,2,13
+HR,Approval,High,3,5,1,5,4
+HR,Planning,Critical,5,2,2,4,27
+Administration,Reporting,Low,1,4,0,3,13
+Sales,Maintenance,Medium,1,2,3,3,15
+Marketing,Planning,High,5,1,3,5,24
+IT,Customer Request,Medium,5,1,0,2,8
+Customer Support,Customer Request,High,2,5,2,2,5
+HR,Development,Critical,4,5,1,2,4
+Operations,Testing,Low,5,1,0,1,21
+Marketing,Testing,High,4,5,5,2,5
+Finance,Documentation,Medium,4,3,3,2,18
+HR,Development,Low,3,4,2,4,9
+Administration,Planning,Low,4,2,5,1,7
+Operations,Maintenance,Low,1,3,3,4,19
+Sales,Development,Critical,4,5,3,1,7
+Administration,Maintenance,Low,3,5,5,1,27
+Finance,Development,Low,4,5,0,4,15
+Operations,Development,Critical,1,3,2,4,4
+HR,Customer Request,High,2,3,1,1,2
+HR,Documentation,High,5,4,1,3,18
+Sales,Data Entry,Medium,4,4,2,1,26
+IT,Approval,Critical,3,2,0,5,7
+Marketing,Data Entry,Low,2,1,5,3,22
+Marketing,Development,High,1,1,3,1,13
+IT,Customer Request,High,2,5,4,1,16
+Marketing,Review,Critical,4,1,1,3,3
+Operations,Maintenance,Medium,1,4,5,3,25
+IT,Testing,Critical,1,2,3,1,19
+Customer Support,Maintenance,Critical,2,5,0,4,27
+IT,Documentation,High,3,5,1,1,20
+Marketing,Planning,Low,4,3,5,5,17
+Customer Support,Data Entry,Critical,1,2,5,2,7
+Sales,Planning,Low,1,5,4,1,11
+Sales,Planning,High,4,2,4,3,20
+HR,Documentation,Low,2,5,3,3,13
+Operations,Customer Request,Critical,2,5,1,1,6
+Customer Support,Reporting,Critical,5,4,1,4,26
+Administration,Customer Request,Critical,2,4,5,1,13
+Customer Support,Review,Critical,2,3,3,2,26
+HR,Development,Medium,3,1,2,4,12
+Marketing,Review,Low,5,5,5,3,4
+IT,Documentation,Critical,5,1,1,3,14
+HR,Approval,Low,1,3,1,1,3
+HR,Customer Request,High,4,3,1,3,12
+HR,Development,Low,2,2,4,5,20
+Finance,Testing,Medium,2,1,1,4,3
+Marketing,Reporting,High,2,5,1,5,26
+Sales,Planning,Critical,5,3,0,5,3
+Operations,Maintenance,High,1,5,2,3,10
+Customer Support,Reporting,High,1,5,5,4,17
+Sales,Data Entry,Low,1,2,0,4,25
+IT,Development,High,2,3,0,5,11
+Sales,Documentation,Low,2,2,0,2,5
+Finance,Planning,Critical,2,2,3,1,5
+Marketing,Customer Request,Medium,2,2,0,1,9
+Customer Support,Reporting,High,3,1,2,1,22
+Operations,Development,Medium,4,2,3,2,16
+Sales,Documentation,Low,4,1,1,1,18
+Sales,Planning,Medium,2,5,0,2,24
+Marketing,Approval,Critical,1,1,2,1,30
+Finance,Approval,High,5,5,5,4,8
+Operations,Approval,Low,1,1,2,2,7
+HR,Maintenance,Critical,1,3,5,1,13
+HR,Documentation,Low,2,1,0,4,22
+HR,Customer Request,Low,2,3,2,5,2
+Sales,Data Entry,Critical,1,1,0,2,5
+Sales,Testing,High,5,3,5,4,2
+Sales,Testing,Critical,3,3,4,5,12
+Operations,Maintenance,High,5,2,4,2,25
+Operations,Testing,Critical,1,5,4,4,24
+IT,Reporting,Low,5,5,1,4,13
+Operations,Maintenance,Critical,1,4,3,2,20
+Finance,Review,Medium,1,2,5,2,17
+Finance,Data Entry,Low,1,3,1,5,7
+Finance,Documentation,Critical,1,5,1,1,4
+Marketing,Data Entry,Low,5,4,5,4,18
+Finance,Documentation,Medium,4,4,5,2,5
+HR,Review,Critical,3,5,0,4,7
+Marketing,Review,High,5,3,3,4,24
+Operations,Reporting,Low,1,5,2,5,13
+Sales,Maintenance,Medium,1,2,0,5,5
+Operations,Development,Low,2,4,3,4,5
+Operations,Reporting,Medium,3,4,1,4,19
+Operations,Data Entry,Medium,4,4,3,3,26
+Finance,Reporting,Critical,2,4,1,5,15
+Operations,Documentation,High,2,2,3,4,30
+Operations,Maintenance,High,5,4,5,2,10
+IT,Approval,High,4,5,3,3,19
+Finance,Customer Request,Critical,4,4,1,4,4
+Customer Support,Data Entry,Critical,3,3,2,3,4
+Administration,Testing,Low,5,5,2,2,26
+Marketing,Approval,Critical,4,1,4,2,7
+Administration,Maintenance,Low,3,5,4,1,8
+Finance,Documentation,Low,2,1,0,1,5
+Administration,Testing,Low,2,1,0,3,29
+IT,Documentation,Critical,3,4,3,3,19
+HR,Testing,Medium,2,4,4,1,21
+Sales,Approval,Critical,4,1,3,4,15
+Sales,Development,Low,2,2,1,1,9
+Finance,Customer Request,Medium,5,2,2,4,16
+Sales,Documentation,Low,2,2,2,4,18
+Finance,Review,High,3,1,1,5,22
+Operations,Reporting,Medium,2,4,5,1,25
+Administration,Reporting,Critical,4,2,0,4,4
+IT,Testing,High,3,4,5,3,5
+HR,Maintenance,Critical,5,4,5,1,21
+HR,Review,High,5,4,0,5,21
+Finance,Development,Critical,4,4,2,4,17
+Sales,Testing,Low,2,4,2,5,29
+IT,Maintenance,Medium,2,2,5,1,5
+Finance,Approval,High,4,5,0,4,29
+IT,Planning,High,2,1,1,4,21
+Sales,Reporting,High,2,5,2,3,5
+Customer Support,Testing,Medium,3,2,1,3,8
+Finance,Documentation,High,5,4,5,1,30
+Administration,Approval,Critical,4,3,0,4,21
+Finance,Documentation,High,4,3,4,1,18
+Sales,Approval,High,2,4,3,5,21
+HR,Development,Medium,5,1,5,5,12
+Marketing,Documentation,High,1,2,4,3,7
+HR,Planning,High,5,2,1,3,21
+Operations,Data Entry,Low,4,3,2,3,18
+HR,Approval,Low,1,5,5,5,12
+Customer Support,Review,High,5,4,5,5,13
+Administration,Planning,Medium,2,1,5,5,9
+IT,Review,Medium,5,4,1,3,12
+Administration,Planning,High,5,5,2,5,11
+Operations,Development,High,4,3,0,1,28
+Sales,Testing,Critical,1,1,1,4,17
+Marketing,Data Entry,Medium,5,1,5,5,27
+Sales,Customer Request,Low,4,4,1,1,19
+Finance,Development,Critical,5,4,4,2,6
+Finance,Reporting,High,3,4,3,3,23
+IT,Reporting,Medium,3,5,3,3,3
+Customer Support,Documentation,Critical,3,1,5,3,7
+Sales,Reporting,Critical,5,1,3,3,16
+Operations,Review,Medium,1,5,1,5,22
+Finance,Reporting,Medium,5,1,1,1,29
+Operations,Reporting,Low,4,5,3,1,11
+Sales,Customer Request,Critical,3,5,3,1,28
+Sales,Customer Request,Critical,3,3,3,4,4
+Administration,Reporting,Critical,4,2,3,5,18
+Marketing,Planning,High,5,3,3,4,4
+Administration,Reporting,Low,1,1,2,3,19
+Sales,Documentation,Critical,2,3,4,2,27
+Administration,Approval,High,4,1,3,2,28
+Administration,Customer Request,Low,4,4,1,4,25
+Customer Support,Documentation,High,2,5,5,1,2
+Operations,Maintenance,Medium,3,3,2,5,20
+Sales,Maintenance,High,4,5,4,5,29
+Administration,Data Entry,Critical,5,3,5,1,9
+Administration,Reporting,Critical,2,4,4,2,8
+Finance,Reporting,High,1,5,0,1,2
+IT,Documentation,Low,5,3,3,2,11
+Finance,Customer Request,High,4,1,4,5,5
+Finance,Data Entry,Medium,5,5,3,3,7
+Customer Support,Customer Request,Low,3,3,5,2,25
+Customer Support,Development,Low,5,2,0,2,2
+Marketing,Approval,High,2,2,0,2,3
+HR,Testing,High,1,2,2,5,29
+Administration,Documentation,High,2,4,4,4,4
+Sales,Review,Medium,5,2,5,4,16
+Customer Support,Reporting,Medium,3,2,5,4,25
+Marketing,Development,High,2,3,1,1,29
+HR,Reporting,Critical,4,1,5,2,2
+Marketing,Approval,Medium,1,5,0,3,14
+Finance,Approval,Critical,1,5,5,5,24
+Administration,Data Entry,Low,1,2,3,3,25
+Operations,Development,High,2,2,4,2,14
+Operations,Maintenance,Low,1,5,4,1,17
+Finance,Approval,Low,4,3,3,4,7
+Operations,Data Entry,Medium,2,1,2,2,10
+Operations,Maintenance,High,1,3,1,2,12
+Finance,Customer Request,High,3,2,3,3,22
+HR,Maintenance,Medium,3,4,3,2,4
+HR,Documentation,Medium,2,2,2,3,23
+Administration,Review,Critical,2,1,1,4,20
+Operations,Review,Critical,4,1,3,1,21
+Administration,Customer Request,Critical,2,3,3,3,10
+IT,Maintenance,High,4,1,3,3,20
+Finance,Approval,Critical,2,5,4,2,24
+HR,Approval,High,1,4,3,2,27
+Marketing,Documentation,Medium,4,5,1,5,22
+HR,Customer Request,Low,3,5,5,4,28
+Sales,Documentation,High,4,4,4,3,27
+Operations,Reporting,High,2,5,1,2,21
+Finance,Customer Request,Critical,2,2,4,5,11
+Sales,Planning,Critical,3,2,1,5,17
+Sales,Development,Critical,1,4,3,1,26
+HR,Approval,High,4,5,2,2,12
+Sales,Review,Medium,5,1,3,3,6
+Sales,Review,Low,4,1,4,4,29
+Finance,Testing,Low,1,2,4,5,8
+IT,Approval,Low,4,4,3,1,19
+Administration,Customer Request,Low,3,2,5,5,25
+Administration,Customer Request,Critical,4,4,5,3,19
+Finance,Maintenance,Low,1,3,3,1,21
+Customer Support,Testing,High,1,1,4,4,6
+Administration,Planning,High,1,5,5,4,27
+Marketing,Development,Medium,1,5,4,2,5
+IT,Development,Critical,1,5,3,5,25
+Sales,Review,High,4,1,4,2,11
+Customer Support,Review,Critical,3,5,4,2,29
+Administration,Review,Medium,4,4,0,5,11
+HR,Customer Request,Medium,1,5,0,1,24
+Operations,Review,Critical,1,1,2,1,29
+Customer Support,Approval,Low,4,4,3,4,24
+Administration,Maintenance,Medium,1,1,1,1,10
+Operations,Maintenance,Medium,4,2,0,1,2
+IT,Approval,High,4,2,1,5,13
+IT,Customer Request,Medium,4,4,5,3,20
+HR,Development,High,1,2,0,4,30
+Sales,Reporting,Low,5,5,1,3,28
+Operations,Customer Request,Low,3,3,2,4,29
+IT,Data Entry,High,4,2,1,5,5
+Sales,Documentation,High,4,4,3,2,9
+Customer Support,Reporting,Medium,2,4,3,5,21
+Sales,Review,Critical,5,1,0,5,7
+HR,Planning,High,5,4,4,4,29
+Operations,Testing,High,2,1,2,1,18
+Sales,Approval,High,1,1,3,5,26
+Marketing,Maintenance,Low,5,2,3,2,2
+Operations,Reporting,Low,1,3,2,1,16
+Marketing,Review,Low,5,5,3,3,9
+Customer Support,Documentation,Low,3,4,0,2,29
+Customer Support,Review,Low,1,4,5,2,2
+Sales,Testing,Medium,5,5,4,3,6
+Marketing,Maintenance,High,3,1,5,3,14
+HR,Maintenance,High,5,1,2,3,19
+Finance,Maintenance,Critical,3,2,1,1,27
+Operations,Customer Request,High,1,1,4,1,17
+IT,Reporting,Low,3,5,4,2,6
+Marketing,Customer Request,Low,3,2,5,1,8
+IT,Customer Request,Low,1,2,2,2,23
+Finance,Review,Critical,4,5,4,5,22
+HR,Reporting,Critical,3,3,2,2,23
+Operations,Reporting,Critical,3,4,3,3,19
+Marketing,Data Entry,Medium,4,3,4,5,24
+Customer Support,Development,Medium,3,5,2,1,16
+IT,Maintenance,High,2,4,2,1,14
+Administration,Review,Critical,4,1,5,2,29
+Finance,Development,Medium,2,1,1,5,19
+Customer Support,Reporting,Critical,5,3,5,1,29
+Marketing,Reporting,Critical,4,2,4,3,10
+Marketing,Reporting,Medium,2,2,2,1,5
+IT,Testing,Medium,3,2,1,5,19
+Customer Support,Approval,Low,1,2,0,3,25
+Marketing,Review,Medium,3,3,1,4,29
+Customer Support,Maintenance,Medium,3,3,3,1,4
+Operations,Documentation,Low,2,3,3,5,13
+IT,Review,Low,4,1,1,4,22
+Sales,Development,Low,3,5,3,4,28
+IT,Data Entry,Medium,3,3,2,1,9
+Sales,Maintenance,Critical,3,1,5,3,15
+Finance,Customer Request,High,5,2,0,5,27
+Sales,Review,Low,5,5,3,3,24
+Customer Support,Maintenance,Medium,2,3,0,5,20
+Administration,Reporting,High,3,1,0,3,30
+Customer Support,Maintenance,Medium,3,2,5,4,22
+Customer Support,Planning,High,4,4,0,2,5
+Administration,Testing,Low,4,3,4,1,6
+Administration,Maintenance,Medium,4,1,1,1,17
+HR,Testing,Critical,1,4,3,2,30
+Sales,Planning,High,3,3,2,1,10
+IT,Approval,Critical,2,2,1,5,21
+IT,Data Entry,Low,2,1,1,4,17
+Operations,Maintenance,High,1,1,4,3,4
+Marketing,Data Entry,Medium,4,4,1,2,23
+Marketing,Testing,Critical,2,3,0,1,26
+Operations,Development,High,5,4,5,2,20
+Sales,Maintenance,Medium,5,4,5,3,17
+Customer Support,Maintenance,High,5,2,3,2,21
+HR,Planning,High,3,3,4,4,19
+Operations,Review,Medium,1,5,3,2,29
+HR,Documentation,Low,3,1,0,2,28
+Finance,Data Entry,Medium,3,3,5,3,14
+Finance,Reporting,Low,5,2,5,3,3
+HR,Testing,Medium,3,1,3,5,4
+IT,Development,Critical,1,3,1,2,28
+IT,Data Entry,Low,4,5,3,4,14
+Marketing,Approval,Critical,1,1,5,2,14
+Administration,Planning,Critical,4,1,2,5,4
+Sales,Documentation,Low,2,3,2,2,8
+IT,Approval,High,1,3,2,2,25
+HR,Testing,Low,3,2,0,4,8
+Administration,Planning,Medium,1,4,1,2,5
+Operations,Review,Critical,2,2,1,3,18
+IT,Maintenance,Critical,4,2,1,4,28
+Customer Support,Data Entry,Low,5,4,3,4,24
+Finance,Testing,High,4,4,0,2,18
+IT,Maintenance,High,1,3,4,4,29
+Customer Support,Documentation,High,1,1,4,1,6
+Customer Support,Testing,Critical,4,4,4,5,21
+Marketing,Planning,Medium,2,3,1,3,30
+Administration,Review,Critical,4,5,5,3,6
+Marketing,Documentation,Medium,1,4,4,1,27
+Sales,Data Entry,High,5,5,4,1,7
+Customer Support,Review,Medium,4,5,0,4,11
+Operations,Approval,High,2,5,0,3,25
+Administration,Approval,Low,3,3,0,5,26
+Finance,Maintenance,Medium,1,3,1,4,5
+Marketing,Approval,Critical,3,1,1,1,24
+Sales,Data Entry,Low,5,1,5,4,13
+Marketing,Development,Critical,4,1,0,1,14
+Marketing,Development,Critical,5,4,0,2,27
+IT,Review,Critical,4,1,1,2,24
+Finance,Testing,Medium,2,1,2,2,23
+Administration,Development,Low,5,3,3,5,20
+IT,Review,Critical,1,5,4,3,12
+Customer Support,Data Entry,Critical,4,2,3,2,15
+HR,Reporting,Critical,2,1,5,4,30
+HR,Planning,High,1,1,2,4,21
+Sales,Documentation,Medium,2,3,3,2,8
+Customer Support,Reporting,Medium,2,2,3,3,2
+Sales,Testing,Critical,4,1,1,4,21
+HR,Documentation,High,1,1,0,3,3
+HR,Customer Request,Medium,5,3,1,1,19
+Sales,Development,Critical,4,4,1,1,23
+Sales,Reporting,Critical,5,2,2,1,30
+IT,Approval,Low,1,3,3,5,30
+HR,Review,Critical,2,5,5,2,4
+Operations,Planning,High,1,4,5,3,21
+Sales,Customer Request,High,1,3,5,1,18
+IT,Review,High,5,2,4,3,19
+IT,Customer Request,Low,5,1,3,3,12
+Marketing,Maintenance,Critical,3,3,3,1,21
+IT,Testing,High,5,5,4,2,21
+HR,Customer Request,Low,2,1,5,2,8
+Customer Support,Review,Low,4,3,4,3,2
+Sales,Documentation,Medium,2,4,2,2,18
+Finance,Testing,Medium,4,2,3,4,5
+Administration,Review,Low,3,1,4,1,20
+Customer Support,Documentation,High,5,2,0,3,25
+Sales,Reporting,Critical,2,1,1,1,13
+Operations,Development,Medium,3,3,3,2,30
+Administration,Maintenance,High,3,2,3,4,29
+Finance,Maintenance,Critical,4,5,2,3,10
+Sales,Data Entry,High,3,2,1,3,22
+Operations,Documentation,Medium,4,3,1,4,10
+Customer Support,Reporting,Medium,5,1,0,3,20
+Finance,Testing,Critical,1,2,5,5,13
+Finance,Reporting,Medium,5,2,5,2,12
+HR,Reporting,High,5,2,3,1,25
+IT,Testing,Low,5,2,4,5,22
+Administration,Approval,Low,3,2,4,5,14
+Finance,Testing,Critical,1,1,0,2,15
+HR,Customer Request,Critical,5,2,0,1,3
+IT,Data Entry,Low,4,5,1,1,19
+Marketing,Customer Request,High,1,2,2,3,7
+HR,Reporting,High,4,2,3,3,8
+Finance,Reporting,High,5,3,2,4,2
+IT,Development,Low,2,3,3,1,30
+Customer Support,Testing,Critical,3,1,1,3,7
+Operations,Reporting,Critical,1,1,3,4,9
+Customer Support,Documentation,Critical,4,5,1,3,25
+HR,Testing,Critical,1,3,3,5,16
+Operations,Review,Critical,1,4,1,5,24
+Marketing,Documentation,Medium,5,4,4,1,10
+Operations,Maintenance,Medium,4,2,0,1,12
+Operations,Development,High,1,1,4,1,21
+Sales,Reporting,High,3,4,1,5,27
+Administration,Customer Request,Low,1,5,4,4,2
+Marketing,Development,Low,2,2,3,5,29
+IT,Planning,High,2,5,5,5,27
+Administration,Development,Medium,5,4,3,4,25
+HR,Development,Critical,3,4,0,1,11
+Administration,Testing,Low,4,1,2,4,10
+Sales,Data Entry,Medium,2,2,5,5,5
+HR,Customer Request,Critical,3,3,2,1,17
+HR,Development,Low,5,4,4,5,26
+IT,Maintenance,Critical,3,2,1,4,13
+Finance,Development,High,4,3,4,2,14
+Finance,Reporting,Critical,2,3,3,1,11
+Customer Support,Planning,Low,2,4,3,1,30
+HR,Maintenance,Medium,5,4,4,2,8
+Sales,Reporting,High,2,1,4,4,7
+Operations,Data Entry,High,2,1,2,2,23
+Marketing,Review,Critical,3,5,3,5,12
+Sales,Maintenance,Low,2,1,5,4,14
+Customer Support,Reporting,High,2,4,4,2,8
+Administration,Maintenance,Critical,2,2,1,3,29
+Operations,Data Entry,Medium,2,1,4,5,29
+IT,Customer Request,Low,2,5,1,5,11
+HR,Review,High,1,4,4,1,2
+Marketing,Approval,Critical,2,4,0,2,3
+Customer Support,Reporting,High,2,4,5,4,15
+Administration,Testing,High,5,5,5,5,8
+IT,Maintenance,Critical,3,5,2,3,30
+Customer Support,Data Entry,Critical,3,2,1,3,2
+Administration,Planning,High,4,1,2,3,23
+HR,Customer Request,Medium,1,4,3,1,13
+Finance,Planning,Critical,1,5,3,3,7
+Operations,Development,Critical,4,1,2,2,8
+Sales,Maintenance,High,3,1,5,2,7
+IT,Development,High,5,2,5,5,12
+Customer Support,Maintenance,Medium,3,2,1,2,26
+HR,Testing,Medium,4,4,4,4,2
+Sales,Data Entry,Medium,2,5,2,3,10
+Sales,Planning,Low,2,3,5,4,14
+Marketing,Maintenance,Medium,5,1,4,4,21
+Sales,Customer Request,Medium,1,4,2,4,27
+HR,Approval,Critical,3,4,1,5,16
+Customer Support,Testing,Critical,2,2,3,5,9
+Finance,Testing,Critical,4,3,2,5,22
+HR,Data Entry,Critical,1,2,3,2,20
+Sales,Maintenance,High,1,3,2,2,8
+Sales,Testing,High,3,4,3,3,2
+Sales,Testing,High,3,1,5,2,27
+Administration,Testing,High,4,5,0,5,20
+IT,Development,Low,3,3,1,3,21
+Marketing,Reporting,High,5,5,0,1,18
+Sales,Review,Low,4,2,2,3,24
+HR,Approval,High,4,2,3,5,24
+Customer Support,Development,Critical,1,3,4,4,22
+Sales,Reporting,Low,3,4,5,2,18
+Administration,Review,Low,4,2,1,3,17
+HR,Reporting,Critical,2,2,4,3,20
+Operations,Documentation,Medium,4,4,3,2,14
+Operations,Documentation,Low,2,3,5,5,9
+Customer Support,Planning,Critical,2,4,4,2,22
+HR,Review,High,1,3,1,3,8
+Operations,Maintenance,Medium,1,2,3,3,28
+Operations,Planning,Low,3,5,0,3,16
+HR,Review,Critical,4,3,0,4,19
+Marketing,Development,High,3,5,1,3,8
+IT,Review,Medium,1,5,0,1,28
+Operations,Planning,Low,5,3,3,3,8
+Sales,Review,Medium,1,3,3,2,23
+HR,Reporting,Critical,5,4,3,4,11
+Marketing,Documentation,High,4,5,3,1,23
+Customer Support,Approval,Low,5,3,1,1,11
+Administration,Data Entry,Medium,1,1,3,3,7
+Finance,Development,Critical,4,1,5,5,30
+HR,Testing,High,2,2,0,1,4
+HR,Approval,High,2,5,1,2,16
+HR,Customer Request,High,1,5,0,2,13
+Administration,Data Entry,Low,2,5,4,1,21
+Operations,Documentation,Critical,2,2,1,5,21
+Administration,Maintenance,Medium,4,4,4,5,5
+IT,Customer Request,Low,4,4,5,4,18
+Sales,Testing,Medium,1,1,4,4,3
+Marketing,Review,Medium,4,5,5,3,21
+Operations,Maintenance,Low,2,3,1,2,25
+Customer Support,Testing,Critical,4,4,3,4,16
+HR,Customer Request,High,1,4,3,4,27
+Operations,Testing,Critical,2,2,1,3,24
+Administration,Testing,High,2,1,3,4,25
+IT,Documentation,Low,5,3,0,2,18
+Administration,Testing,Critical,2,1,2,5,8
+Sales,Reporting,Low,5,3,3,5,27
+Administration,Review,Critical,3,4,3,4,8
+HR,Approval,Low,3,4,4,4,3
+Administration,Reporting,Low,1,3,5,3,5
+Administration,Documentation,Critical,1,2,3,5,28
+Sales,Planning,Medium,2,3,1,5,3
+HR,Data Entry,High,4,2,4,5,24
+Finance,Development,Medium,5,3,4,4,3
+Customer Support,Reporting,Medium,3,4,2,5,19
+Marketing,Documentation,High,1,3,5,1,7
+HR,Planning,Critical,1,3,0,5,28
+IT,Development,High,4,3,1,3,23
+HR,Data Entry,High,3,4,3,3,19
+Administration,Approval,Low,2,2,1,3,19
+IT,Maintenance,High,2,2,4,1,11
+Finance,Data Entry,Low,5,1,0,1,8
+Operations,Planning,Critical,1,3,4,3,10
+Administration,Data Entry,Medium,2,2,5,3,30
+HR,Customer Request,Critical,4,2,5,4,6
+HR,Customer Request,Medium,5,2,3,1,6
+HR,Review,Medium,2,2,5,5,16
+Finance,Testing,Critical,4,5,3,3,27
+Sales,Customer Request,Medium,2,2,2,4,28
+HR,Review,Low,4,1,1,2,15
+Marketing,Testing,Medium,1,5,2,3,11
+HR,Testing,Critical,4,5,0,3,4
+Operations,Customer Request,High,4,4,1,5,21
+IT,Documentation,High,1,1,2,3,7
+Customer Support,Documentation,Medium,3,5,2,3,21
+IT,Development,Low,3,4,2,4,14
+Marketing,Planning,Low,3,2,0,4,17
+Administration,Reporting,Low,4,1,5,3,25
+HR,Reporting,Low,4,5,5,2,16
+Customer Support,Planning,Medium,5,4,5,5,19
+Marketing,Approval,Low,3,3,2,3,5
+Finance,Approval,Low,3,1,1,4,30
+Customer Support,Development,Low,4,3,1,1,24
+Administration,Maintenance,Critical,1,3,5,2,13
+Sales,Development,High,3,1,0,2,12
+Customer Support,Reporting,High,3,4,2,3,7
+HR,Review,Medium,4,4,5,1,23
+Sales,Maintenance,High,4,2,5,1,18
+Administration,Development,High,1,5,2,2,9
+Marketing,Testing,Medium,2,2,5,4,9
+Marketing,Reporting,Low,5,2,1,2,14
+Sales,Review,High,3,2,0,4,28
+Sales,Approval,Critical,2,2,5,1,10
+HR,Approval,Low,5,3,4,3,6
+Sales,Documentation,Medium,5,2,1,3,20
+Marketing,Reporting,Medium,5,5,4,1,20
+Marketing,Documentation,Critical,3,2,2,4,8
+IT,Customer Request,High,4,2,2,2,16
+Finance,Testing,Critical,5,3,4,3,17
+Customer Support,Customer Request,High,4,3,5,3,21
+Sales,Review,Medium,2,3,0,4,13
+HR,Planning,High,5,1,2,2,23
+Operations,Maintenance,High,5,5,1,1,17
+Sales,Approval,Low,1,2,3,4,27
+Marketing,Testing,Medium,1,5,3,1,26
+Finance,Data Entry,Low,2,1,2,2,20
+Marketing,Maintenance,High,1,5,0,1,7
+Operations,Development,High,3,2,5,2,2
+HR,Customer Request,Low,3,1,1,2,17
+IT,Maintenance,High,3,3,5,1,16
+Operations,Reporting,Medium,1,3,5,4,20
+HR,Documentation,Medium,3,4,4,4,8
+Operations,Testing,High,4,3,3,3,21
+HR,Planning,High,3,3,4,3,24
+HR,Customer Request,Low,5,4,0,1,10
+HR,Approval,Low,5,5,3,2,27
+HR,Approval,Low,3,5,0,5,21
+Marketing,Documentation,Low,3,5,2,5,30
+Administration,Development,Low,2,2,2,1,12
+HR,Approval,Low,2,4,1,2,27
+Administration,Customer Request,Low,5,3,5,3,4
+IT,Approval,Low,1,2,1,1,28
+HR,Documentation,High,2,5,1,3,17
+Operations,Planning,High,3,3,5,5,29
+Sales,Planning,Medium,5,3,2,1,26
+IT,Documentation,Low,1,3,0,4,15
+Administration,Planning,Critical,3,1,4,2,17
+Finance,Development,Critical,4,4,0,4,20
+Sales,Review,Critical,1,3,2,3,10
+Operations,Testing,Medium,1,4,0,1,6
+HR,Reporting,Medium,4,2,2,1,5
+Sales,Customer Request,Medium,3,3,3,1,3
+Operations,Maintenance,High,1,4,0,3,30
+Marketing,Customer Request,High,2,3,2,1,21
+Customer Support,Maintenance,High,4,3,0,3,6
+Marketing,Data Entry,High,2,4,2,1,9
+HR,Reporting,Low,2,1,5,3,24
+Customer Support,Documentation,Low,3,2,3,5,24
+Sales,Review,High,4,1,3,3,2
+Finance,Testing,Medium,3,2,0,5,9
+Finance,Development,High,5,3,4,2,17
+Operations,Customer Request,Critical,4,5,4,3,25
+IT,Data Entry,Low,3,2,3,5,13
+HR,Customer Request,High,4,1,1,1,3
+IT,Development,Low,4,1,3,3,14
+IT,Customer Request,Medium,2,1,4,5,26
+Marketing,Maintenance,Low,3,5,2,1,23
+Marketing,Development,Critical,1,3,1,3,4
+Finance,Development,Medium,4,4,4,5,10
+Administration,Customer Request,Low,3,3,0,4,22
+Administration,Testing,Low,5,1,1,3,16
+Operations,Maintenance,Medium,1,1,1,5,10
+Customer Support,Testing,Low,5,5,5,5,2
+IT,Approval,Medium,2,1,5,5,12
+Operations,Development,Low,1,3,2,4,25
+Customer Support,Documentation,Critical,1,4,4,5,21
+Sales,Maintenance,Low,2,5,4,3,15
+Customer Support,Approval,Medium,3,2,5,1,29
+Customer Support,Testing,Critical,1,1,4,1,5
+Sales,Documentation,Low,4,4,5,3,16
+Customer Support,Documentation,High,4,3,3,5,26
+Sales,Testing,Critical,4,5,0,2,21
+IT,Development,Low,3,1,4,5,25
+Administration,Data Entry,High,1,4,4,4,26
+IT,Documentation,Medium,5,3,2,4,7
+HR,Data Entry,Critical,2,3,3,5,26
+Sales,Testing,Critical,2,5,2,5,11
+Finance,Approval,Medium,5,3,3,1,18
+Marketing,Planning,Medium,1,4,0,1,29
+HR,Planning,Medium,4,1,4,2,15
+Marketing,Reporting,Low,1,3,2,5,30
+Sales,Testing,High,2,4,1,5,10
+Administration,Customer Request,Medium,2,1,5,5,25
+Marketing,Development,Critical,2,2,3,5,5
+Operations,Maintenance,High,5,4,5,1,19
+Finance,Development,High,5,2,1,3,9
+Marketing,Data Entry,High,1,2,3,5,10
+Operations,Planning,Low,4,2,2,2,3
+Sales,Data Entry,Critical,2,3,2,4,20
+Administration,Documentation,Medium,5,1,0,5,21
+Administration,Maintenance,High,2,2,0,1,4
+Finance,Approval,High,3,1,1,2,2
+HR,Reporting,Medium,1,3,3,3,28
+Operations,Data Entry,Low,1,1,4,3,26
+Finance,Documentation,Low,4,3,5,3,21
+Marketing,Maintenance,Critical,2,3,1,1,19
+Customer Support,Data Entry,Critical,3,4,5,1,11
+Customer Support,Planning,Critical,4,4,3,1,13
+Sales,Planning,High,1,5,2,5,29
+Customer Support,Approval,High,2,4,4,1,24
+Marketing,Data Entry,Low,4,2,4,3,6
+Customer Support,Documentation,High,2,2,0,4,4
+Administration,Maintenance,High,2,2,2,5,16
+Customer Support,Testing,Medium,5,4,3,3,22
+HR,Approval,Medium,3,2,1,4,28
+Finance,Testing,Medium,2,3,0,1,9
+IT,Review,Low,5,3,0,4,12
+HR,Documentation,Low,1,1,1,2,27
+Finance,Documentation,High,4,5,3,1,23
+Operations,Testing,High,4,4,2,1,29
+Sales,Testing,High,5,1,3,5,29
+Customer Support,Approval,Critical,1,3,5,1,21
+Customer Support,Planning,Critical,1,5,4,4,7
+Finance,Approval,Low,2,2,5,1,8
+Administration,Customer Request,Low,1,5,5,2,10
+Customer Support,Testing,Medium,3,4,3,3,28
+IT,Data Entry,Medium,3,5,4,4,18
+Administration,Development,Medium,5,5,2,3,6
+Sales,Maintenance,High,4,3,4,2,6
+Customer Support,Data Entry,Low,4,5,5,4,27
+Marketing,Testing,Medium,1,2,3,2,24
+Customer Support,Maintenance,High,3,2,0,1,7
+Administration,Customer Request,Medium,5,5,4,5,16
+Finance,Approval,Medium,2,3,1,1,20
+Operations,Maintenance,High,2,1,2,4,14
+Sales,Data Entry,Critical,5,4,4,4,19
+Operations,Development,Critical,4,5,4,3,16
+Administration,Planning,Critical,5,4,3,1,30
+Sales,Approval,Medium,1,2,4,5,7
+Sales,Customer Request,Critical,2,5,5,3,30
+IT,Maintenance,Critical,5,1,4,2,15
+Operations,Documentation,Low,1,3,3,5,20
+Sales,Customer Request,Medium,4,2,1,3,30
+Marketing,Reporting,Low,3,4,1,3,11
+Administration,Approval,Critical,4,4,0,3,15
+Sales,Testing,Medium,2,1,0,5,25
+Administration,Maintenance,High,2,3,2,2,28
+Sales,Development,Medium,1,2,4,3,3
+Operations,Maintenance,Critical,1,3,5,5,12
+Sales,Documentation,Critical,5,4,1,3,29
+Operations,Approval,Medium,1,1,2,5,23
+Sales,Data Entry,Medium,5,5,0,2,24
+Marketing,Planning,Critical,4,5,0,3,15
+IT,Data Entry,Low,2,3,5,5,21
+Finance,Planning,Low,3,4,0,5,11
+Sales,Documentation,High,2,3,4,1,28
+Sales,Reporting,High,5,3,0,4,17
+IT,Review,Medium,5,2,5,5,7
+Operations,Customer Request,Low,3,3,0,3,21
+Operations,Approval,High,1,5,0,1,28
+Customer Support,Planning,High,3,2,3,3,22
+Administration,Data Entry,High,3,4,2,5,13
+IT,Customer Request,Critical,3,5,3,4,25
+IT,Testing,Low,5,1,0,4,18
+Finance,Reporting,Critical,2,5,5,3,6
+Customer Support,Reporting,Low,3,3,0,2,27
+Marketing,Approval,Medium,4,3,0,1,22
+HR,Customer Request,Medium,1,3,4,5,29
+Administration,Data Entry,High,2,3,1,5,23
+Customer Support,Reporting,Low,2,4,0,2,24
+Operations,Review,High,2,4,5,3,3
+HR,Testing,Critical,5,3,3,3,24
+Sales,Review,Critical,2,4,2,1,18
+IT,Customer Request,Medium,2,1,4,5,19
+Sales,Documentation,High,5,5,2,3,19
+Administration,Customer Request,Medium,1,5,5,4,19
+Administration,Customer Request,Low,5,5,2,1,9
+Operations,Approval,Critical,3,3,3,2,11
+Customer Support,Documentation,Critical,2,5,4,4,7
+Customer Support,Reporting,Medium,2,3,0,2,15
+HR,Data Entry,Critical,1,3,0,3,24
+IT,Development,Low,2,3,1,5,22
+Customer Support,Review,Low,5,1,3,1,3
+Operations,Customer Request,Critical,1,2,0,1,17
+Operations,Maintenance,Critical,4,5,0,2,6
+Marketing,Testing,Medium,1,4,5,4,7
+Marketing,Planning,Low,5,4,4,3,23
+Sales,Development,Medium,5,3,5,4,4
+HR,Maintenance,Critical,2,2,4,2,16
+Sales,Customer Request,High,1,4,5,1,5
+Customer Support,Data Entry,High,3,2,3,3,26
+Operations,Reporting,Medium,5,1,5,3,11
+Finance,Review,Low,4,2,3,2,29
+Operations,Planning,Low,3,4,3,5,30
+IT,Development,Low,2,1,0,4,16
+Marketing,Approval,High,2,3,2,1,10
+Administration,Approval,Low,5,4,3,4,14
+Sales,Testing,Medium,5,2,5,1,21
+Administration,Data Entry,Critical,5,5,4,1,6
+IT,Data Entry,High,4,2,0,3,11
+Marketing,Data Entry,Critical,4,5,5,3,2
+Marketing,Customer Request,High,3,5,4,1,10
+IT,Approval,Critical,3,2,1,5,26
+Marketing,Review,High,2,1,5,4,22
+Sales,Testing,Medium,4,1,4,5,21
+Operations,Review,High,5,1,4,4,25
+Sales,Development,Low,2,5,1,2,19
+Marketing,Documentation,High,4,3,0,2,20
+Sales,Customer Request,Critical,5,1,1,1,8
+HR,Planning,Critical,3,3,3,4,12
+Finance,Testing,Critical,2,2,2,2,18
+Customer Support,Approval,Medium,4,3,4,1,28
+IT,Data Entry,Critical,2,2,4,5,28
+Finance,Approval,Medium,3,2,0,2,4
+Administration,Review,Critical,4,3,0,4,8
+IT,Planning,High,4,2,0,3,29
+IT,Documentation,High,2,1,1,2,10
+Sales,Planning,Medium,1,1,4,5,9
+Operations,Approval,Critical,5,1,2,3,19
+Operations,Planning,Critical,5,1,3,4,10
+Finance,Development,Low,5,3,0,2,10
+Operations,Customer Request,Medium,4,2,5,4,11
+HR,Reporting,Medium,2,1,5,1,2
+Operations,Development,Low,3,2,3,4,26
+IT,Review,Low,4,4,0,5,24
+Finance,Planning,Critical,4,2,3,5,24
+Sales,Reporting,Medium,2,4,1,1,21
+IT,Customer Request,Low,3,2,5,2,13
+IT,Development,Critical,1,3,1,3,16
+Operations,Testing,Medium,1,1,2,5,23
+Sales,Reporting,Critical,5,3,1,3,8
+Customer Support,Testing,Critical,2,2,3,1,16
+HR,Customer Request,High,2,1,2,4,17
+HR,Approval,High,1,3,3,3,11
+Customer Support,Maintenance,Critical,3,5,5,5,23
+IT,Review,Medium,4,1,5,4,7
+Marketing,Testing,Low,1,3,2,5,8
+Operations,Data Entry,Critical,2,3,5,2,10
+Sales,Development,High,4,1,4,1,2
+Sales,Data Entry,High,2,3,2,2,27
+Administration,Documentation,High,1,4,3,4,9
+Operations,Documentation,Critical,3,4,0,1,19
+IT,Customer Request,Critical,3,1,1,3,30
+Sales,Review,High,3,5,3,5,11
+Sales,Documentation,Medium,2,2,3,3,12
+Administration,Maintenance,Low,1,2,4,1,29
+Finance,Approval,Low,1,4,3,3,28
+Sales,Development,High,4,5,5,1,24
+Customer Support,Planning,Critical,2,3,4,1,26
+Marketing,Approval,Medium,4,4,3,5,23
+Marketing,Approval,High,1,4,4,4,9
+Customer Support,Planning,Medium,3,4,4,4,16
+Marketing,Review,Medium,3,4,4,1,23
+Sales,Customer Request,High,3,3,3,3,25
+Marketing,Data Entry,Critical,3,5,0,4,16
+HR,Approval,Critical,4,4,0,3,23
+Operations,Customer Request,Critical,4,1,2,2,4
+Operations,Reporting,Critical,4,5,4,2,8
+HR,Documentation,Critical,2,3,2,1,4
+Sales,Approval,Medium,5,5,5,2,18
+Sales,Review,Medium,1,3,3,1,28
+Sales,Approval,Medium,4,1,0,5,15
+IT,Testing,Critical,1,5,3,1,8
+Marketing,Development,High,4,5,2,5,30
+Operations,Testing,Critical,1,5,5,4,3
+Customer Support,Customer Request,Low,1,2,3,2,7
+Sales,Documentation,Medium,1,3,4,3,18
+Sales,Customer Request,Medium,2,1,0,4,24
+Administration,Reporting,Critical,3,4,2,1,24
+Finance,Approval,High,5,4,3,1,23
+Operations,Reporting,Medium,3,1,4,3,29
+HR,Approval,High,3,4,2,2,18
+Sales,Development,Low,1,5,4,4,28
+Administration,Approval,Medium,1,5,3,5,24
+Finance,Data Entry,High,2,1,5,4,25
+Sales,Review,High,1,3,3,2,12
+IT,Maintenance,High,3,5,1,3,27
+Operations,Testing,Critical,3,2,5,3,3
+HR,Data Entry,Critical,5,4,2,1,17
+HR,Planning,Low,5,2,3,3,28
+Sales,Maintenance,Low,1,3,0,5,24
+Finance,Customer Request,High,2,1,4,4,3
+Sales,Planning,High,2,2,0,2,7
+Operations,Planning,Critical,4,5,2,5,23
+Marketing,Reporting,Critical,2,5,1,3,18
+Customer Support,Maintenance,Medium,1,5,3,3,9
+IT,Approval,Low,2,2,3,3,2
+Administration,Planning,Medium,5,3,5,3,22
+Customer Support,Documentation,Low,3,2,3,1,14
+Administration,Testing,Low,5,1,4,3,7
+Finance,Reporting,Critical,4,3,3,1,7
+HR,Maintenance,Medium,3,3,0,3,20
+Sales,Customer Request,Critical,3,2,1,4,9
+IT,Planning,Low,5,2,2,5,22
+HR,Approval,High,5,3,4,1,13
+Customer Support,Review,Low,1,4,0,3,23
+IT,Documentation,High,4,1,1,1,19
+Operations,Review,Medium,4,4,0,2,26
+Administration,Testing,Critical,5,3,0,4,23
+Finance,Maintenance,Critical,2,1,2,2,27
+Administration,Customer Request,Critical,3,2,0,3,29
+IT,Customer Request,Critical,2,1,1,1,6
+Marketing,Review,Critical,5,1,1,1,15
+Administration,Customer Request,Medium,1,2,4,4,8
+IT,Approval,High,2,4,2,3,4
+IT,Planning,Medium,2,4,3,2,7
+HR,Customer Request,Critical,5,2,5,4,17
+Operations,Customer Request,Low,2,2,5,4,8
+Marketing,Data Entry,Medium,3,4,2,1,7
+Finance,Maintenance,High,3,3,0,1,18
+Customer Support,Planning,Medium,4,3,0,2,9
+Administration,Review,Critical,2,2,2,3,11
+Sales,Review,High,1,3,0,5,21
+Administration,Documentation,Medium,2,1,0,4,23
+Administration,Customer Request,High,4,1,0,2,15
+HR,Maintenance,Critical,3,5,4,1,13
+HR,Maintenance,Low,2,2,0,4,8
+Marketing,Data Entry,Medium,3,1,2,5,12
+Sales,Reporting,Low,5,3,3,2,29
+IT,Testing,Critical,5,5,1,5,22
+Operations,Testing,Low,1,1,3,1,10
+Operations,Approval,Medium,3,3,4,5,25
+Customer Support,Maintenance,Low,2,5,0,2,22
+Operations,Review,Critical,4,3,0,4,14
+Sales,Approval,Low,5,1,0,1,4
+Customer Support,Planning,Low,1,1,3,3,9
+Sales,Maintenance,High,2,3,5,4,22
+Customer Support,Development,Low,1,5,3,4,28
+Finance,Maintenance,High,3,2,5,2,5
+Administration,Review,Medium,2,4,1,3,29
+Finance,Maintenance,High,3,1,2,5,11
+Customer Support,Planning,Medium,1,4,1,2,10
+IT,Approval,Low,3,4,0,5,25
+Finance,Review,High,2,2,3,2,12
+Operations,Documentation,Critical,5,2,3,4,7
+Administration,Reporting,Medium,3,5,1,1,2
+Marketing,Customer Request,Low,5,4,4,5,3
+HR,Documentation,Medium,1,1,3,1,5
+Sales,Development,High,2,2,5,2,8
+Administration,Maintenance,Critical,2,1,4,5,7
+Finance,Customer Request,High,3,5,3,3,3
+Sales,Data Entry,High,2,1,3,2,5
+Sales,Testing,Medium,1,5,3,2,8
+Sales,Approval,High,5,5,1,3,23
+Operations,Development,Critical,4,2,1,1,10
+Sales,Data Entry,Critical,3,1,1,3,22
+Sales,Development,Low,1,4,4,1,29
+HR,Planning,Critical,3,3,3,1,19
+Sales,Documentation,High,3,3,0,1,24
+Finance,Data Entry,Low,1,3,5,4,17
+Sales,Approval,High,3,2,1,1,30
+Marketing,Development,Critical,4,3,5,5,9
+Marketing,Review,Low,4,3,2,4,21
+HR,Data Entry,Medium,3,5,4,2,6
+Customer Support,Testing,Low,3,4,5,2,25
+HR,Approval,Low,5,4,4,1,2
+Marketing,Development,Low,2,2,5,1,25
+Sales,Approval,Low,5,4,1,4,26
+Operations,Review,High,1,2,1,3,2
+Administration,Development,Critical,4,2,4,2,13
+IT,Testing,Medium,1,5,0,3,2
+Marketing,Data Entry,Low,3,1,1,4,27
+Customer Support,Documentation,Medium,3,5,3,4,10
+Customer Support,Maintenance,High,2,2,2,2,29
+Administration,Customer Request,High,4,5,3,2,13
+Administration,Documentation,Medium,1,4,5,2,14
+Sales,Development,Critical,1,2,4,3,2
+Operations,Documentation,High,4,3,5,4,29
+Customer Support,Planning,Low,5,2,4,5,23
+Administration,Testing,Critical,1,2,5,4,29
+Customer Support,Documentation,Low,2,4,1,3,12
+HR,Customer Request,Low,3,5,4,3,9
+Customer Support,Customer Request,Medium,3,3,3,1,28
+IT,Documentation,High,5,3,0,3,16
+Sales,Planning,Medium,3,4,3,2,20
+Marketing,Development,High,3,3,0,1,17
+Operations,Customer Request,Critical,4,1,0,5,17
+HR,Review,Low,5,5,1,4,8
+HR,Approval,Low,4,4,4,3,30
+Marketing,Customer Request,Medium,2,5,5,3,3
+Finance,Reporting,Low,4,5,2,2,16
+Administration,Customer Request,Low,4,3,0,5,12
+Marketing,Data Entry,High,5,5,4,5,8
+Customer Support,Reporting,Low,1,3,5,1,14
+Sales,Maintenance,Medium,5,2,5,5,8
+IT,Maintenance,Medium,5,5,1,3,24
+IT,Maintenance,High,5,5,5,5,18
+Finance,Customer Request,Critical,5,4,5,1,10
+Finance,Data Entry,Low,1,4,0,3,18
+Finance,Review,High,3,1,0,1,11
+Finance,Documentation,Medium,3,1,5,4,17
+Finance,Planning,Critical,1,2,5,1,4
+Operations,Approval,High,3,3,2,3,10
+HR,Approval,Low,4,3,4,1,23
+Customer Support,Testing,Low,4,4,3,1,27
+Marketing,Reporting,Critical,1,3,0,1,19
+IT,Review,Low,5,3,3,3,19
+IT,Reporting,Medium,3,5,1,5,8
+Administration,Development,Low,1,4,0,5,18
+Administration,Reporting,Critical,2,1,0,1,9
+Finance,Customer Request,Critical,5,4,0,2,17
+Administration,Testing,Low,5,5,4,3,20
+Administration,Review,Critical,1,2,0,1,3
+Sales,Maintenance,Medium,2,5,0,1,20
+Finance,Data Entry,Critical,2,4,3,3,15
+Sales,Reporting,Medium,2,3,1,1,11
+Customer Support,Review,Low,4,4,4,4,13
+Administration,Data Entry,Critical,4,2,0,2,7
+Operations,Testing,Medium,5,2,4,2,18
+IT,Approval,Critical,2,3,5,4,16
+Finance,Documentation,Low,4,3,2,4,21
+Marketing,Review,Critical,3,4,5,5,24
+Finance,Review,Critical,1,1,3,2,18
+HR,Approval,Medium,4,1,5,5,21
+Operations,Reporting,Medium,5,4,1,4,17
+Marketing,Review,Medium,2,3,0,4,7
+Sales,Approval,Low,2,1,2,5,26
+Customer Support,Development,High,5,5,4,2,29
+HR,Customer Request,Low,2,3,1,3,14
+Customer Support,Documentation,Critical,2,2,5,5,7
+Customer Support,Maintenance,High,4,4,2,4,2
+HR,Approval,Low,1,2,1,4,17
+HR,Development,Medium,2,3,3,2,29
+Administration,Data Entry,Medium,2,2,3,4,18
+Finance,Reporting,High,4,5,2,1,13
+IT,Approval,Low,1,2,2,2,2
+Sales,Documentation,Low,5,2,0,2,28
+Finance,Documentation,Low,3,4,0,5,20
+Operations,Review,Critical,1,4,5,2,16
+Finance,Documentation,Low,3,1,2,4,22
+Finance,Testing,Low,4,1,2,4,25
+Administration,Review,High,2,2,3,5,2
+Administration,Approval,High,1,4,4,3,3
+Finance,Maintenance,High,2,4,4,1,27
+Marketing,Review,High,1,1,1,3,11
+HR,Maintenance,Low,5,4,5,5,18
+Administration,Data Entry,Critical,1,5,3,2,25
+IT,Approval,Low,1,2,5,2,9
+Marketing,Reporting,Low,5,4,4,5,5
+Finance,Data Entry,Medium,3,2,3,5,25
+Operations,Planning,Low,5,4,0,1,9
+HR,Data Entry,Medium,4,5,3,3,17
+Operations,Development,Low,2,3,1,1,15
+IT,Documentation,High,1,2,0,1,5
+Sales,Approval,Medium,2,3,4,2,23
+HR,Data Entry,High,5,5,3,2,27
+IT,Approval,Low,2,4,1,1,9
+Customer Support,Customer Request,Critical,3,5,0,1,25
+Sales,Documentation,High,4,1,1,2,10
+Marketing,Development,High,4,5,4,1,24
+Finance,Maintenance,High,5,5,4,1,20
+Customer Support,Testing,Low,5,3,2,4,16
+Marketing,Reporting,Critical,5,1,1,2,13
+Customer Support,Data Entry,Low,4,4,5,2,2
+Customer Support,Approval,Medium,4,3,2,4,15
+Sales,Customer Request,Medium,5,4,0,5,4
+Customer Support,Maintenance,Low,2,2,5,5,23
+Sales,Maintenance,High,3,4,4,2,27
+IT,Approval,Low,3,4,1,1,10
+Administration,Data Entry,Medium,5,3,5,3,25
+Operations,Approval,Medium,2,5,3,5,21
+Administration,Maintenance,Critical,3,2,5,3,23
+Administration,Data Entry,Low,1,4,2,5,8
+HR,Approval,Critical,2,2,1,2,22
+Customer Support,Development,Low,2,5,4,5,29
+HR,Planning,Low,5,1,2,4,29
+Marketing,Data Entry,High,2,5,5,3,15
+Marketing,Planning,Low,4,4,0,3,29
+Marketing,Testing,High,5,1,0,3,14
+IT,Data Entry,High,1,4,3,3,6
+IT,Data Entry,Low,5,5,4,3,17
+Operations,Data Entry,Medium,4,1,2,5,12
+Finance,Reporting,Low,1,5,3,1,17
+Customer Support,Review,Critical,2,3,0,3,13
+Finance,Planning,High,2,2,3,1,7
+Marketing,Approval,Critical,3,2,4,3,26
+Marketing,Customer Request,Low,2,2,5,5,8
+HR,Planning,Low,2,4,2,4,11
+Sales,Development,High,5,1,3,2,24
+Customer Support,Documentation,Low,3,2,1,3,26
+HR,Planning,Low,3,5,3,5,7
+Operations,Data Entry,Critical,5,4,0,3,19
+HR,Customer Request,Critical,4,3,2,3,2
+Operations,Customer Request,Low,3,5,3,5,21
+Finance,Customer Request,High,3,1,0,4,2
+Customer Support,Reporting,High,1,1,4,4,7
+IT,Planning,Medium,1,5,4,1,3
+IT,Maintenance,Low,3,4,0,5,22
+Marketing,Review,Low,2,5,0,2,6
+IT,Development,Critical,2,3,0,5,18
+HR,Data Entry,High,3,1,3,5,7
+HR,Development,Low,4,3,5,5,7
+Operations,Planning,High,1,5,0,5,30
+Sales,Review,Medium,1,5,0,1,5
+Customer Support,Reporting,High,1,2,1,1,18
+Administration,Customer Request,Critical,4,3,2,3,20
+Marketing,Planning,Critical,2,3,5,2,24
+IT,Testing,High,3,4,2,4,27
+HR,Data Entry,Critical,2,5,4,1,30
+Operations,Approval,High,4,1,1,5,21
+Administration,Review,High,4,5,2,4,7
+Sales,Data Entry,Low,3,1,2,5,11
+IT,Review,Low,4,5,1,5,27
+Marketing,Review,High,4,4,3,2,18
+Marketing,Data Entry,Medium,3,4,5,5,24
+Operations,Customer Request,Critical,1,3,4,4,16
+Administration,Development,Medium,5,5,3,3,18
+Customer Support,Planning,High,3,2,0,2,29
+Customer Support,Approval,Medium,4,3,5,1,20
+Finance,Testing,Low,3,4,5,3,18
+Marketing,Documentation,Critical,3,5,3,5,29
+Sales,Review,Low,1,1,3,3,26
+Administration,Development,High,3,2,0,1,17
+Marketing,Review,Low,2,5,0,3,24
+IT,Development,Low,5,4,3,1,17
+Marketing,Reporting,Medium,3,1,0,5,4
+Operations,Maintenance,Low,2,4,5,5,29
+HR,Approval,Medium,3,4,1,3,7
+Administration,Testing,Low,4,1,3,2,17
+Marketing,Maintenance,Low,4,5,1,4,7
+Administration,Development,High,2,1,4,1,12
+Administration,Data Entry,High,1,5,5,4,4
+IT,Reporting,Critical,1,2,1,4,28
+Operations,Review,Critical,2,4,0,1,17
+Finance,Reporting,Low,2,2,2,5,28
+Finance,Data Entry,High,5,4,2,3,26
+Administration,Development,Critical,1,1,4,5,26
+Finance,Documentation,Medium,4,5,1,3,14
+Sales,Testing,High,2,3,0,2,22
+IT,Planning,Critical,4,5,0,1,2
+Administration,Customer Request,Critical,3,5,5,2,4
+Administration,Data Entry,Critical,1,4,4,5,28
+Finance,Planning,High,1,3,0,5,15
+IT,Testing,High,3,3,0,2,15
+HR,Customer Request,Low,5,1,3,3,21
+HR,Testing,High,3,2,4,1,12
+HR,Maintenance,Low,2,2,0,3,8
+IT,Development,Critical,2,4,1,1,28
+Finance,Testing,Medium,1,5,3,1,4
+Customer Support,Customer Request,Medium,5,3,2,3,8
+IT,Maintenance,High,1,4,5,2,23
+Operations,Reporting,High,4,1,5,3,2
+Customer Support,Reporting,Critical,5,3,3,5,29
+HR,Reporting,Critical,1,3,3,2,30
+Marketing,Data Entry,Low,4,3,1,4,17
+Marketing,Development,Critical,2,2,4,1,25
+Finance,Approval,Low,1,5,4,5,25
+Administration,Customer Request,Critical,4,3,1,1,2
+Customer Support,Review,Medium,2,1,4,3,17
+Marketing,Documentation,Medium,2,3,0,4,24
+Sales,Testing,Medium,3,2,2,2,15
+Finance,Documentation,High,3,3,0,4,15
+Marketing,Customer Request,High,3,4,0,3,28
+Marketing,Data Entry,High,1,1,1,3,14
+Administration,Testing,High,1,5,4,1,17
+Operations,Review,Medium,5,1,1,5,27
+Customer Support,Testing,High,5,1,3,1,28
+Sales,Maintenance,Critical,1,4,3,4,18
+Customer Support,Documentation,Medium,1,5,3,1,22
+Operations,Data Entry,High,5,1,5,1,20
+HR,Maintenance,Low,3,5,1,1,21
+Customer Support,Testing,Low,4,3,3,1,13
+Finance,Testing,Medium,3,3,3,4,11
+IT,Review,Critical,1,1,1,5,6
+IT,Approval,Low,3,1,5,5,25
+HR,Data Entry,Medium,2,5,3,2,15
+Marketing,Approval,Low,3,4,0,2,24
+Sales,Planning,Low,5,4,3,3,13
+Administration,Reporting,Low,1,1,0,1,19
+HR,Reporting,Medium,3,2,4,4,5
+Marketing,Documentation,Medium,3,5,4,4,24
+Sales,Testing,Critical,4,4,1,2,17
+Finance,Planning,Medium,4,4,4,2,30
+IT,Data Entry,Medium,2,1,1,2,22
+Sales,Data Entry,Low,5,1,5,4,22
+IT,Data Entry,High,3,3,3,5,9
+Marketing,Development,Low,5,3,2,3,2
+Administration,Review,Medium,1,2,5,5,6
+Administration,Reporting,Low,3,2,2,4,5
+IT,Maintenance,Medium,1,4,4,5,6
+IT,Documentation,Low,1,2,2,1,23
+HR,Customer Request,High,1,3,0,4,15
+HR,Approval,Low,1,2,5,4,30
+Operations,Testing,High,3,1,2,5,5
+HR,Testing,Critical,1,2,4,1,27
+HR,Data Entry,Medium,1,5,3,3,27
+Administration,Customer Request,Low,3,2,2,5,4
+IT,Testing,Low,4,3,3,1,4
+Customer Support,Maintenance,Critical,3,5,0,4,21
+Administration,Customer Request,Low,1,2,4,3,30
+Finance,Review,Critical,3,4,2,3,2
+Finance,Testing,Critical,5,4,1,1,20
+Administration,Review,High,5,1,1,4,4
+Administration,Testing,Low,4,2,4,3,26
+Marketing,Data Entry,Low,2,4,2,5,24
+Operations,Customer Request,Critical,3,2,0,1,13
+Administration,Testing,Critical,4,2,5,2,13
+Finance,Reporting,Low,5,3,3,4,18
+Finance,Development,Low,2,3,1,1,27
+Finance,Planning,Low,4,3,2,2,27
+Operations,Customer Request,Low,1,1,1,4,19
+Customer Support,Testing,Medium,4,4,5,2,17
+HR,Documentation,Medium,5,5,1,1,25
+Operations,Development,Low,2,3,2,4,11
+IT,Testing,Critical,4,3,3,3,15
+Marketing,Testing,Low,1,5,4,5,27
+Marketing,Development,High,5,1,2,2,29
+IT,Planning,High,1,1,1,4,29
+Operations,Approval,Low,5,3,3,3,29
+Operations,Review,Medium,2,2,0,4,11
+Sales,Maintenance,Critical,2,4,1,5,18
+Marketing,Planning,Medium,1,2,1,5,11
+Sales,Documentation,High,5,4,0,4,14
+Sales,Customer Request,High,2,1,2,1,23
+Administration,Approval,Medium,1,4,1,5,29
+Customer Support,Documentation,Critical,3,5,3,5,24
+IT,Approval,High,1,1,3,4,28
+Marketing,Testing,Critical,5,3,4,4,15
+Marketing,Data Entry,Medium,5,3,5,1,27
+Operations,Development,Medium,2,1,3,3,15
+Finance,Approval,Medium,5,4,1,4,10
+Administration,Review,High,5,1,3,2,20
+Administration,Data Entry,Low,5,3,1,3,11
+Finance,Documentation,Critical,2,2,5,5,28
+Customer Support,Planning,Critical,4,4,3,2,24
+Operations,Maintenance,Low,1,5,2,3,5
+Marketing,Review,High,1,3,0,2,22
+IT,Data Entry,High,2,3,1,3,15
+Administration,Data Entry,High,2,5,0,2,21
+IT,Development,High,3,2,3,2,5
+Customer Support,Review,Medium,2,1,5,4,4
+Administration,Review,High,3,4,1,1,10
+HR,Planning,Critical,1,2,3,4,14
+IT,Testing,Critical,1,4,0,3,20
+HR,Review,Critical,1,1,0,1,16
+Sales,Approval,Critical,5,3,1,3,30
+Customer Support,Review,Low,4,4,3,3,13
+HR,Reporting,Critical,1,5,1,4,12
+Administration,Development,High,1,5,5,3,28
+Administration,Maintenance,Critical,2,5,5,2,2
+Marketing,Documentation,Critical,5,5,1,5,5
+Sales,Data Entry,Critical,2,4,0,1,19
+Sales,Development,High,4,5,3,2,26
+Finance,Testing,Low,3,3,5,2,6
+HR,Documentation,Critical,5,3,4,4,21
+Sales,Development,Critical,3,4,2,2,23
+IT,Approval,High,4,2,3,1,17
+Administration,Customer Request,Medium,2,5,0,1,10
+Operations,Testing,Medium,5,4,2,5,25
+HR,Documentation,Critical,4,1,4,4,16
+Operations,Testing,Critical,2,5,0,1,6
+Customer Support,Documentation,Critical,4,4,2,2,18
+Customer Support,Customer Request,Critical,4,4,0,2,19
+Administration,Approval,Medium,5,2,2,1,2
+IT,Data Entry,Medium,5,3,1,3,21
+Finance,Planning,High,4,4,1,5,8
+Customer Support,Customer Request,Critical,3,2,3,2,28
+HR,Testing,Low,3,3,0,3,16
+HR,Customer Request,High,1,3,0,5,8
+HR,Documentation,Low,2,3,4,3,30
+Marketing,Approval,High,4,1,2,2,17
+Administration,Data Entry,High,4,1,2,4,28
+Customer Support,Customer Request,Low,4,1,3,4,30
+Administration,Maintenance,High,3,1,1,5,18
+Administration,Data Entry,Medium,3,1,0,1,22
+Operations,Reporting,High,4,1,0,4,7
+IT,Documentation,Low,4,3,5,1,2
+IT,Approval,Critical,2,1,4,3,2
+Sales,Maintenance,Medium,1,5,0,5,22
+Operations,Documentation,High,2,2,4,2,18
+Customer Support,Review,Low,4,4,2,1,3
+Operations,Data Entry,Low,5,3,5,4,14
+Customer Support,Customer Request,Low,2,5,1,2,13
+Finance,Maintenance,Low,4,5,4,4,2
+Marketing,Reporting,Low,5,2,3,5,15
+HR,Review,Medium,3,4,2,1,16
+IT,Planning,High,1,5,5,5,28
+Marketing,Customer Request,Medium,4,1,5,2,25
+IT,Review,High,4,5,0,2,14
+Operations,Maintenance,Medium,2,4,2,5,6
+Customer Support,Data Entry,Medium,2,5,3,4,28
+IT,Customer Request,Critical,1,1,1,4,26
+Administration,Reporting,Medium,5,2,4,2,2
+Customer Support,Customer Request,Low,4,5,0,4,30
+Administration,Planning,Critical,1,4,4,1,19
+Customer Support,Planning,Critical,2,3,4,5,28
+Finance,Data Entry,High,5,2,2,1,9
+HR,Review,High,2,4,3,1,22
+Administration,Customer Request,Critical,4,2,1,2,6
+Sales,Testing,Medium,5,1,4,2,24
+Marketing,Documentation,Medium,5,4,3,1,23
+HR,Reporting,High,4,4,3,5,14
+Administration,Testing,Medium,2,5,0,2,7
+Customer Support,Maintenance,Critical,4,3,0,3,3
+Finance,Data Entry,Low,2,4,4,3,16
+IT,Review,Medium,2,5,3,4,12
+IT,Customer Request,Low,3,4,2,3,12
+HR,Reporting,High,4,2,4,4,14
+Finance,Maintenance,Low,2,5,5,4,5
+Administration,Approval,Low,5,4,4,5,5
+HR,Documentation,Medium,4,1,4,1,3
+IT,Reporting,High,1,5,2,5,10
+Marketing,Customer Request,Medium,5,4,4,4,22
+Operations,Testing,Critical,1,4,5,4,4
+Customer Support,Customer Request,Critical,5,2,1,5,15
+Administration,Customer Request,Low,5,4,3,4,15
+Administration,Planning,Critical,5,1,0,1,28
+Sales,Customer Request,Medium,5,2,5,1,5
+Marketing,Reporting,Critical,3,5,3,4,19
+Operations,Review,Medium,5,4,5,3,14
+Operations,Documentation,High,3,4,3,4,20
+Operations,Documentation,Medium,3,3,0,1,15
+IT,Planning,Medium,2,5,1,3,8
+Finance,Maintenance,Low,4,5,2,3,27
+Sales,Testing,Critical,2,4,5,2,22
+Customer Support,Customer Request,High,1,2,2,4,14
+Sales,Development,Low,5,5,2,1,12
+HR,Planning,Low,4,2,1,3,10
+Operations,Development,Medium,3,5,4,4,26
+Customer Support,Approval,Medium,5,1,4,3,18
+Finance,Documentation,Medium,1,3,4,4,18
+HR,Documentation,Critical,2,3,4,1,8
+HR,Development,Critical,5,4,5,3,29
+Administration,Customer Request,Critical,5,5,5,1,7
+HR,Customer Request,Critical,3,3,0,4,29
+IT,Testing,High,1,5,4,5,8
+Administration,Planning,Medium,2,2,0,2,27
+Administration,Maintenance,Low,1,5,1,5,29
+Administration,Planning,Medium,5,5,4,4,6
+Sales,Testing,Low,2,1,4,5,10
+Sales,Reporting,Critical,4,1,5,2,17
+IT,Reporting,Critical,3,2,5,5,14
+Finance,Review,Critical,4,2,1,4,23
+Operations,Review,High,2,5,4,1,11
+Sales,Maintenance,Critical,3,1,5,5,15
+Administration,Testing,Medium,3,4,4,1,15
+Administration,Maintenance,High,5,5,1,4,19
+IT,Customer Request,Medium,4,5,3,2,25
+Administration,Data Entry,Low,4,1,2,3,20
+Operations,Approval,Low,1,4,4,5,7
+Marketing,Customer Request,Critical,1,4,0,5,18
+Marketing,Customer Request,High,5,1,2,3,16
+Administration,Development,Medium,3,1,0,5,10
+HR,Testing,Low,2,1,1,5,30
+HR,Review,Medium,1,3,1,5,27
+Operations,Approval,Critical,4,5,1,4,22
+HR,Data Entry,Critical,4,2,2,3,13
+HR,Testing,Medium,4,4,0,5,4
+Finance,Reporting,Low,3,5,4,1,28
+Sales,Documentation,Critical,2,3,4,5,28
+IT,Customer Request,Low,4,2,5,4,14
+Customer Support,Data Entry,Low,4,3,5,1,23
+HR,Maintenance,Critical,3,4,5,2,26
+Administration,Maintenance,Medium,2,2,1,4,8
+Finance,Customer Request,Critical,2,3,1,5,10
+Operations,Planning,Low,1,1,3,1,22
+Marketing,Reporting,Critical,4,4,4,1,19
+Customer Support,Maintenance,High,4,4,1,3,25
+Customer Support,Development,Medium,3,2,4,4,26
+Operations,Customer Request,High,5,2,5,4,17
+Finance,Data Entry,Critical,1,3,1,1,27
+IT,Reporting,Medium,1,5,5,3,12
+Marketing,Development,Low,3,1,0,1,26
+Marketing,Data Entry,Critical,1,2,0,5,21
+Customer Support,Maintenance,High,3,5,3,2,9
+Operations,Data Entry,Critical,3,2,3,2,16
+Customer Support,Customer Request,Low,4,1,1,1,25
+Marketing,Maintenance,Medium,3,3,1,4,12
+Customer Support,Documentation,High,5,5,1,5,4
+IT,Approval,Low,3,3,1,2,7
+IT,Approval,Low,2,4,3,5,13
+Administration,Customer Request,Critical,2,5,1,1,24
+Sales,Review,High,4,2,0,2,21
+Sales,Development,Low,3,3,0,1,12
+Administration,Review,Low,4,3,0,2,4
+Finance,Customer Request,Low,5,2,4,5,30
+IT,Review,Critical,1,1,5,2,30
+Customer Support,Reporting,High,3,2,5,3,30
+Administration,Development,Critical,1,3,3,5,25
+Sales,Review,Low,1,1,0,1,30
+IT,Maintenance,High,2,5,4,3,3
+Administration,Approval,Critical,5,5,3,1,17
+Marketing,Development,High,1,5,3,3,26
+IT,Approval,Critical,1,2,0,5,4
+Administration,Approval,Critical,4,3,3,4,30
+Customer Support,Development,Medium,1,1,2,1,15
+Marketing,Reporting,Critical,1,1,0,1,19
+Customer Support,Testing,Critical,5,4,0,3,30
+Finance,Customer Request,Low,3,1,2,1,29
+Administration,Testing,Critical,4,1,5,2,17
+Marketing,Customer Request,Medium,5,5,2,5,9
+HR,Reporting,Medium,2,5,3,5,6
+Sales,Customer Request,High,5,4,5,4,8
+Operations,Reporting,Critical,4,4,3,5,10
+Marketing,Testing,High,3,3,3,2,18
+Marketing,Planning,Low,3,3,5,2,30
+Finance,Development,Critical,1,4,4,1,9
+Finance,Testing,Low,5,3,2,3,22
+IT,Documentation,Low,5,5,0,3,29
+Administration,Documentation,High,5,2,2,3,30
+IT,Maintenance,Medium,4,5,5,2,23
+Finance,Customer Request,Medium,5,3,2,2,20
+Customer Support,Maintenance,High,2,3,2,4,4
+IT,Review,High,4,1,4,5,27
+Sales,Documentation,High,1,2,3,2,23
+IT,Development,High,3,5,4,5,17
+Administration,Data Entry,Low,2,1,2,1,25
+Administration,Testing,High,4,3,1,4,26
+IT,Testing,Low,2,4,5,5,17
+Marketing,Approval,Medium,3,4,2,5,12
+Sales,Data Entry,Medium,2,3,0,1,3
+HR,Planning,High,5,5,0,4,4
+IT,Testing,Medium,5,2,0,3,27
+Operations,Maintenance,High,4,4,2,4,25
+Marketing,Reporting,High,5,5,1,1,18
+HR,Customer Request,High,2,4,2,3,18
+HR,Planning,Medium,3,2,4,3,18
+HR,Maintenance,High,2,4,1,2,14
+Customer Support,Approval,Medium,2,1,3,1,2
+Marketing,Documentation,Critical,4,4,1,1,18
+Operations,Approval,High,4,4,5,5,12
+Customer Support,Documentation,Critical,2,5,3,3,30
+IT,Approval,High,2,2,0,4,11
+IT,Customer Request,High,5,5,1,3,5
+Finance,Reporting,Critical,3,2,1,4,2
+Administration,Review,Low,4,5,4,3,23
+HR,Development,Critical,4,3,0,4,6
+Administration,Data Entry,Critical,2,5,3,1,28
+Sales,Approval,High,2,5,4,3,10
+Operations,Development,High,1,1,4,4,24
+Administration,Planning,High,3,5,3,5,30
+HR,Approval,Critical,5,1,0,5,10
+Customer Support,Documentation,Critical,3,1,1,1,15
+Operations,Maintenance,High,1,2,0,2,29
+Customer Support,Planning,Low,5,2,3,1,8
+HR,Approval,Critical,2,3,5,4,23
+Finance,Customer Request,High,2,4,0,1,10
+HR,Customer Request,Low,1,1,3,5,26
+Marketing,Testing,High,5,1,5,4,16
+Administration,Data Entry,High,1,5,5,2,27
+Finance,Data Entry,Medium,1,2,5,3,13
+Marketing,Data Entry,Low,3,3,3,5,11
+HR,Planning,Low,4,4,3,2,7
+IT,Planning,Low,4,5,2,3,10
+Marketing,Planning,High,2,4,4,5,25
+HR,Documentation,Low,1,1,2,1,23
+Administration,Review,High,2,5,0,3,15
+Administration,Data Entry,Low,1,3,4,3,12
+HR,Reporting,Low,3,1,2,1,13
+Marketing,Customer Request,Low,2,1,2,4,9
+Sales,Approval,Critical,5,1,2,3,2
+HR,Testing,Medium,3,2,1,4,10
+Finance,Development,Critical,5,3,1,1,21
+Administration,Testing,Medium,5,1,3,4,5
+HR,Approval,Medium,5,2,5,5,25
+Customer Support,Approval,Critical,5,4,1,2,18
+Marketing,Data Entry,Low,2,3,3,4,16
+IT,Documentation,Medium,2,4,0,1,24
+Finance,Data Entry,Medium,4,5,1,5,3
+Customer Support,Data Entry,Low,4,5,5,5,25
+HR,Approval,Low,1,3,1,2,16
+Administration,Reporting,Low,4,5,1,1,6
+Customer Support,Planning,Low,2,4,1,5,27
+Customer Support,Reporting,High,1,4,0,2,5
+Marketing,Planning,Medium,3,2,3,2,15
+Operations,Documentation,High,3,1,3,2,26
+Administration,Approval,Low,3,2,2,1,27
+Marketing,Reporting,Critical,3,3,4,2,11
+Operations,Development,High,2,5,1,4,27
+HR,Reporting,Low,5,4,1,2,4
+HR,Customer Request,Critical,5,2,1,2,18
+Sales,Approval,Critical,3,1,4,1,20
+HR,Review,Critical,5,2,1,2,14
+Operations,Development,Medium,1,1,0,4,6
+Finance,Review,High,4,3,4,5,20
+Marketing,Reporting,Medium,1,1,5,1,9
+Administration,Customer Request,High,4,3,1,5,23
+Administration,Review,Low,3,3,0,3,20
+Customer Support,Customer Request,Low,4,3,1,4,4
+Sales,Data Entry,Medium,2,5,2,1,14
+Marketing,Reporting,Critical,4,1,2,1,9
+Operations,Customer Request,High,4,5,3,2,4
+Customer Support,Data Entry,Medium,3,2,2,5,8
+Sales,Data Entry,Critical,3,1,2,5,23
+Sales,Development,Critical,4,4,4,5,17
+Operations,Documentation,Low,4,3,4,2,16
+Finance,Review,High,5,4,0,3,6
+Administration,Maintenance,Critical,1,1,5,2,5
+Administration,Documentation,Critical,3,4,1,2,23
+HR,Planning,Medium,2,3,3,5,26
+HR,Customer Request,Medium,2,3,1,5,25
+Operations,Review,Critical,1,2,0,2,2
+Operations,Testing,Medium,4,1,0,2,16
+Operations,Data Entry,Critical,2,5,5,1,15
+Finance,Customer Request,Critical,5,2,4,2,2
+Customer Support,Planning,Critical,4,5,3,3,11
+Customer Support,Customer Request,Medium,5,5,5,5,8
+Sales,Reporting,Medium,3,2,5,2,14
+Marketing,Maintenance,High,5,4,0,5,20
+Administration,Documentation,Medium,2,5,1,3,24
+IT,Planning,High,3,4,2,3,26
+Operations,Documentation,High,1,3,5,1,8
+Finance,Maintenance,Low,2,2,4,3,12
+Operations,Documentation,Critical,1,4,5,1,15
+IT,Documentation,High,1,2,1,1,15
+Operations,Approval,Medium,4,4,2,1,4
+Sales,Review,Medium,5,2,3,1,26
+HR,Approval,High,4,2,0,1,18
+Sales,Customer Request,Medium,4,1,4,4,13
+Sales,Maintenance,Critical,5,3,2,2,20
+Sales,Approval,High,5,4,5,4,21
+Marketing,Maintenance,High,2,3,0,2,4
+HR,Planning,Low,2,3,5,2,25
+Customer Support,Testing,Low,3,5,5,4,26
+IT,Testing,High,4,2,2,4,24
+Marketing,Planning,Critical,5,2,3,3,17
+Customer Support,Maintenance,High,5,3,3,3,26
+Operations,Customer Request,Low,2,4,0,5,21
+Sales,Documentation,Low,3,2,2,1,20
+HR,Review,Critical,3,5,3,3,18
+Marketing,Testing,High,1,2,4,4,18
+HR,Documentation,Medium,3,1,3,2,22
+IT,Review,Critical,5,4,3,1,21
+Operations,Documentation,High,2,3,4,5,17
+Administration,Testing,Medium,1,1,3,1,7
+Administration,Customer Request,Low,4,3,2,5,25
+HR,Development,Low,4,2,3,5,20
+Administration,Approval,Medium,4,5,4,2,2
+Operations,Testing,Low,2,2,3,2,4
+Sales,Reporting,Critical,2,2,1,3,19
+Customer Support,Reporting,Critical,3,3,2,2,5
+Operations,Testing,Low,3,4,3,2,8
+Operations,Planning,High,3,5,4,2,10
+Customer Support,Documentation,Medium,2,3,4,2,8
+Marketing,Maintenance,Medium,2,5,1,2,23
+IT,Review,Critical,3,4,5,5,8
+Administration,Review,High,5,2,5,3,17
+Finance,Data Entry,Critical,5,5,3,3,12
+Administration,Review,High,2,4,1,5,4
+Sales,Review,Critical,2,3,4,1,21
+Operations,Data Entry,Critical,1,1,0,5,24
+Administration,Planning,Low,3,2,5,3,10
+HR,Reporting,Critical,2,5,4,2,3
+Administration,Testing,Medium,3,4,0,3,23
+Marketing,Maintenance,Medium,1,3,2,4,24
+Sales,Approval,Medium,2,2,4,5,18
+Sales,Data Entry,Critical,1,1,0,2,15
+Customer Support,Maintenance,Medium,2,3,1,1,23
+Sales,Development,Critical,5,1,5,4,26
+Marketing,Data Entry,Low,2,4,4,4,19
+Sales,Planning,Medium,2,2,1,4,2
+Sales,Documentation,Medium,5,2,4,3,12
+Marketing,Documentation,Medium,1,4,2,2,8
+Marketing,Data Entry,Critical,4,1,4,1,13
+Marketing,Documentation,Medium,1,2,3,1,7
+Marketing,Planning,Low,3,1,2,3,7
+IT,Maintenance,High,3,3,3,4,27
+HR,Documentation,Critical,1,4,3,5,14
+Customer Support,Approval,High,5,5,1,4,16
+Marketing,Reporting,Medium,5,3,4,2,2
+Sales,Review,High,4,5,3,2,13
+Administration,Testing,Medium,3,5,0,3,28
+Operations,Planning,Critical,3,5,5,5,13
+HR,Development,Low,1,3,4,4,26
+Finance,Maintenance,Medium,1,1,0,1,29
+Finance,Reporting,High,5,2,3,1,19
+Administration,Maintenance,High,1,3,3,1,27
+Administration,Testing,Medium,1,3,0,4,10
+Marketing,Documentation,Medium,4,4,1,2,8
+HR,Data Entry,High,4,4,3,4,18
+Finance,Customer Request,High,1,3,0,3,13
+HR,Documentation,High,3,2,1,5,20
+Administration,Review,Medium,3,1,2,2,28
+Finance,Planning,High,3,5,1,1,20
+Customer Support,Customer Request,High,3,4,4,2,11
+IT,Approval,Medium,5,3,1,2,10
+Administration,Testing,Low,2,2,0,2,23
+HR,Documentation,Low,2,5,1,5,18
+Operations,Data Entry,High,1,3,1,3,29
+Operations,Development,Medium,3,3,3,5,4
+Operations,Reporting,High,5,1,5,5,15
+Operations,Customer Request,Low,1,4,5,5,7
+Administration,Documentation,High,1,1,2,1,25
+Marketing,Customer Request,Low,1,3,3,4,11
+Marketing,Maintenance,High,4,2,3,5,29
+Operations,Development,Critical,3,4,0,3,18
+Sales,Maintenance,Medium,2,5,2,4,8
+Administration,Maintenance,Low,1,4,0,5,5
+HR,Review,High,3,1,4,2,23
+Administration,Customer Request,Critical,2,3,1,2,25
+HR,Customer Request,Medium,3,4,1,4,28
+Administration,Development,Critical,3,4,5,2,5
+Marketing,Approval,Critical,2,2,0,4,14
+Administration,Customer Request,High,2,4,2,2,6
+Sales,Documentation,Low,5,1,2,4,3
+IT,Documentation,Low,4,3,5,3,20
+Administration,Development,Medium,4,4,5,5,9
+HR,Approval,Critical,1,1,3,2,22
+Administration,Review,High,4,4,3,4,29
+Operations,Approval,Medium,1,5,5,1,30
+Administration,Approval,Medium,3,1,2,3,17
+Sales,Review,Medium,3,2,1,4,10
+Sales,Approval,Low,2,4,0,3,15
+HR,Reporting,Critical,3,4,5,2,26
+Customer Support,Approval,Critical,4,2,5,2,15
+Finance,Customer Request,Critical,1,2,3,4,24
+Sales,Documentation,Medium,4,2,4,4,19
+IT,Reporting,Low,1,3,0,5,5
+Operations,Development,Low,4,1,4,3,5
+IT,Customer Request,Low,5,1,3,1,10
+Finance,Customer Request,High,5,5,0,3,9
+Customer Support,Testing,Medium,3,5,0,5,26
+Administration,Documentation,High,2,2,4,4,20
+Marketing,Data Entry,Critical,3,1,3,2,5
+Administration,Customer Request,Low,2,1,1,4,6
+Finance,Development,Medium,2,5,2,3,2
+IT,Documentation,Critical,4,5,2,1,14
+HR,Development,Critical,5,2,4,4,28
+HR,Testing,High,3,3,2,4,23
+Marketing,Planning,Critical,2,4,4,1,5
+Finance,Data Entry,Low,5,2,3,3,25
+Marketing,Testing,Medium,4,1,0,3,12
+Finance,Planning,Medium,1,2,1,5,26
+Operations,Planning,Critical,3,1,2,3,8
+Marketing,Maintenance,Low,3,1,5,3,21
+Administration,Review,Medium,3,2,3,4,9
+Marketing,Reporting,Medium,2,4,1,2,21
+Administration,Testing,Low,1,5,0,4,11
+Administration,Approval,Low,3,1,2,3,4
+Sales,Development,Medium,3,3,2,3,12
+Sales,Data Entry,Critical,1,1,0,3,17
+HR,Customer Request,High,5,3,0,3,9
+Finance,Customer Request,High,1,3,5,4,24
+Sales,Customer Request,Critical,5,3,5,1,20
+HR,Data Entry,Critical,3,2,3,5,3
+Customer Support,Maintenance,Low,2,3,2,1,7
+Finance,Testing,Medium,1,1,0,2,21
+Customer Support,Reporting,High,1,3,2,1,11
+HR,Data Entry,Low,1,4,1,1,21
+Finance,Documentation,High,2,3,4,5,5
+IT,Data Entry,Medium,2,5,0,3,8
+Marketing,Customer Request,Medium,4,4,3,1,11
+Marketing,Reporting,Medium,4,5,5,3,9
+Customer Support,Documentation,Low,5,5,2,2,5
+HR,Documentation,Medium,4,3,2,2,14
+Finance,Development,Medium,5,3,3,4,6
+Marketing,Maintenance,High,2,3,3,2,11
+Finance,Customer Request,Medium,1,3,2,5,8
+Marketing,Documentation,Low,1,4,0,4,12
+HR,Data Entry,Critical,3,3,3,1,22
+IT,Documentation,High,2,5,1,2,25
+Customer Support,Reporting,Low,5,4,0,4,28
+Operations,Review,Critical,1,5,1,5,18
+IT,Reporting,Medium,2,2,4,5,21
+HR,Planning,High,3,4,2,5,17
+Finance,Documentation,Medium,3,2,2,5,5
+Sales,Reporting,Low,4,1,4,4,7
+Administration,Testing,Medium,4,4,1,3,22
+Sales,Development,Critical,2,1,5,3,25
+Sales,Customer Request,Medium,3,2,3,5,8
+Administration,Documentation,High,5,4,4,3,19
+Marketing,Documentation,Medium,1,1,0,4,22
+HR,Documentation,Medium,4,3,3,3,13
+Finance,Maintenance,High,5,3,1,3,7
+Operations,Reporting,Critical,3,5,2,5,20
+Finance,Testing,Medium,4,3,2,1,26
+Operations,Maintenance,Critical,4,5,1,4,28
+Sales,Planning,Medium,2,2,4,5,4
+Sales,Approval,Critical,3,5,2,2,20
+Marketing,Planning,Low,1,3,0,3,7
+HR,Development,Medium,2,1,4,5,22
+HR,Testing,Critical,3,2,5,3,8
+Sales,Reporting,Low,2,2,2,2,28
+HR,Customer Request,High,2,1,0,5,28
+Operations,Reporting,Medium,5,3,1,2,24
+Sales,Data Entry,Medium,2,2,4,2,22
+Operations,Maintenance,Critical,4,1,1,4,17
+Customer Support,Maintenance,High,3,4,0,4,25
+Marketing,Approval,Medium,2,3,1,4,29
+Customer Support,Maintenance,Critical,5,4,3,2,14
+Administration,Review,Low,3,2,3,4,6
+Customer Support,Documentation,Medium,1,3,2,2,21
+Administration,Planning,High,1,2,1,3,19
+Finance,Review,Critical,2,5,0,1,17
+Operations,Planning,Medium,4,4,1,2,27
+HR,Customer Request,High,4,5,2,3,18
+Customer Support,Data Entry,Low,4,1,2,3,29
+Marketing,Maintenance,High,1,2,3,2,5
+Customer Support,Customer Request,Low,2,3,4,2,13
+Finance,Testing,Low,1,2,3,4,19
+Administration,Planning,High,1,5,0,2,2
+Finance,Reporting,Critical,3,2,3,1,13
+Operations,Customer Request,Critical,2,4,1,3,16
+HR,Development,High,4,4,3,1,4
+HR,Reporting,High,1,4,3,1,17
+Customer Support,Reporting,High,1,2,0,4,20
+Finance,Reporting,High,4,4,0,2,7
+HR,Documentation,Low,5,5,4,5,26
+Finance,Documentation,Critical,1,3,1,4,27
+HR,Testing,Critical,2,5,4,4,24
+Finance,Planning,Low,3,2,5,1,27
+Operations,Testing,High,3,5,5,5,28
+HR,Maintenance,High,4,3,3,1,25
+HR,Customer Request,Critical,4,1,5,5,15
+Sales,Review,Low,5,2,5,1,2
+Finance,Approval,Low,2,1,0,4,11
+HR,Review,Medium,1,3,1,2,28
+Operations,Maintenance,High,3,4,4,2,15
+Operations,Testing,Medium,1,4,3,4,14
+HR,Planning,Low,1,2,2,1,13
+Sales,Maintenance,High,3,2,2,1,3
+Finance,Documentation,Medium,4,3,3,1,29
+Marketing,Planning,Low,3,4,0,2,16
+HR,Testing,High,2,5,1,2,8
+Administration,Development,High,1,2,3,5,10
+Operations,Development,Critical,4,5,0,4,7
+Sales,Testing,High,4,1,3,4,17
+Administration,Customer Request,Medium,4,2,1,5,24
+IT,Data Entry,Critical,2,1,0,1,26
+Marketing,Testing,Medium,1,2,3,3,8
+Customer Support,Customer Request,Low,3,4,1,4,27
+Sales,Maintenance,Low,1,2,5,4,14
+Customer Support,Reporting,Critical,4,1,2,5,17
+Administration,Customer Request,Medium,5,2,5,2,22
+Customer Support,Customer Request,Medium,2,5,2,4,2
+IT,Documentation,Low,3,4,3,5,7
+IT,Review,Critical,2,3,3,4,17
+Finance,Planning,Medium,1,4,5,3,6
+Sales,Testing,Low,1,5,4,3,11
+Finance,Planning,Critical,3,1,1,5,22
+Administration,Testing,Critical,3,2,0,1,23
+Operations,Review,Low,4,1,3,4,10
+Operations,Planning,High,2,1,5,3,24
+Sales,Development,Medium,2,1,3,5,5
+HR,Testing,Critical,5,4,5,2,10
+IT,Reporting,Medium,3,2,0,2,25
+Customer Support,Review,Low,5,3,1,1,17
+Administration,Maintenance,Critical,4,1,2,2,16
+Operations,Documentation,Medium,1,4,5,5,14
+Administration,Testing,Medium,3,3,3,2,26
+Administration,Reporting,Critical,4,2,2,1,23
+IT,Documentation,Low,4,4,5,4,28
+Operations,Development,Critical,2,3,2,4,9
+IT,Development,Medium,4,5,3,1,23
+Administration,Development,Medium,3,4,0,3,30
+Marketing,Data Entry,Low,5,1,1,3,14
+Operations,Documentation,High,3,1,3,3,24
+Administration,Documentation,High,3,2,0,2,27
+Operations,Development,Critical,1,5,0,4,7
+IT,Data Entry,High,3,4,1,3,2
+Finance,Review,Medium,1,4,5,4,23
+Customer Support,Testing,Medium,1,1,2,1,8
+Administration,Review,Critical,2,1,4,3,28
+Marketing,Maintenance,High,5,1,0,5,21
+Marketing,Testing,Critical,3,2,3,1,10
+Operations,Data Entry,Medium,4,2,2,5,7
+Finance,Development,Medium,4,4,4,4,11
+HR,Approval,Medium,1,4,4,2,5
+Customer Support,Data Entry,Low,4,4,4,3,20
+Customer Support,Maintenance,Critical,5,4,3,1,29
+HR,Documentation,Low,3,3,4,4,5
+HR,Approval,Low,5,4,5,2,12
+Administration,Reporting,Critical,4,5,0,4,5
+Marketing,Development,Medium,5,4,2,3,6
+IT,Documentation,Critical,5,3,0,5,24
+Operations,Development,Critical,5,5,0,1,21
+HR,Approval,Medium,1,1,1,3,4
+Finance,Development,Low,5,2,2,4,28
+Sales,Customer Request,Low,3,5,2,2,9
+Finance,Maintenance,Medium,3,4,3,3,16
+Customer Support,Review,Critical,2,4,4,3,17
+Operations,Planning,Low,3,4,0,2,18
+Marketing,Review,Medium,5,2,2,3,20
+HR,Planning,High,1,5,4,3,9
+Operations,Documentation,Medium,3,2,5,3,29
+IT,Reporting,High,1,1,2,3,9
+Operations,Customer Request,Low,3,2,0,2,4
+Operations,Reporting,Critical,2,4,1,3,30
+Marketing,Review,High,4,4,0,3,16
+Finance,Planning,High,5,4,2,2,8
+Customer Support,Maintenance,Medium,4,2,2,4,7
+Marketing,Approval,Critical,2,2,5,1,16
+Marketing,Development,Medium,3,2,5,1,11
+Customer Support,Customer Request,Critical,1,2,3,2,22
+Finance,Data Entry,Low,3,3,1,3,16
+Customer Support,Approval,Critical,2,4,1,2,21
+Sales,Approval,Low,2,3,3,3,30
+Marketing,Customer Request,Medium,3,5,4,3,5
+Administration,Customer Request,High,4,5,4,4,7
+Customer Support,Customer Request,Low,2,1,5,5,19
+Finance,Review,Medium,3,2,0,5,6
+IT,Reporting,Medium,2,3,1,5,3
+Administration,Planning,Low,2,1,4,3,12
+Customer Support,Reporting,Critical,1,1,4,5,30
+Administration,Approval,High,3,2,1,1,12
+HR,Approval,Low,1,5,0,4,20
+Operations,Data Entry,Medium,4,2,3,2,4
+Administration,Testing,Medium,3,1,0,3,13
+Sales,Maintenance,Low,3,3,2,3,23
+Administration,Review,Medium,1,5,4,1,15
+HR,Data Entry,High,2,2,0,4,10
+Marketing,Data Entry,Low,2,1,1,3,27
+HR,Review,High,5,1,2,2,2
+Finance,Testing,Low,2,3,0,5,5
+Operations,Documentation,High,3,4,2,5,7
+HR,Maintenance,Medium,2,2,1,3,23
+Finance,Development,Medium,5,2,1,5,22
+HR,Customer Request,High,5,1,3,3,9
+Operations,Reporting,High,5,3,5,5,16
+Sales,Planning,Critical,4,1,0,1,28
+Sales,Approval,Low,4,3,0,5,14
+Operations,Testing,Critical,2,5,2,4,22
+Finance,Approval,Low,2,1,2,3,6
+Operations,Maintenance,Low,1,1,5,2,12
+Sales,Reporting,Medium,2,2,1,3,30
+Marketing,Development,Medium,1,1,0,1,7
+Finance,Customer Request,High,4,4,1,1,15
+Operations,Approval,Low,2,2,2,4,9
+HR,Documentation,Critical,2,2,5,2,21
+Operations,Approval,Critical,4,4,3,2,24
+HR,Documentation,High,3,4,4,3,28
+Customer Support,Approval,Low,4,3,4,4,24
+Finance,Data Entry,Medium,1,2,0,4,4
+HR,Planning,High,3,4,4,5,27
+HR,Approval,Low,4,3,1,3,20
+Marketing,Approval,Critical,3,4,0,1,25
+HR,Planning,Medium,1,3,3,5,15
+Customer Support,Testing,High,3,5,1,1,6
+Administration,Reporting,High,2,4,5,1,2
+HR,Documentation,High,3,2,3,2,22
+Administration,Maintenance,Critical,2,1,4,1,8
+Operations,Maintenance,High,5,3,4,2,6
+Sales,Documentation,Critical,1,5,0,4,13
+Marketing,Planning,Critical,4,1,4,4,3
+IT,Development,High,5,3,2,2,13
+Sales,Planning,Critical,3,5,5,5,26
+Administration,Maintenance,Medium,2,5,1,5,20
+Sales,Maintenance,Medium,3,1,2,1,15
+Administration,Customer Request,Medium,2,4,2,2,2
+IT,Review,High,4,3,5,1,17
+Sales,Documentation,Low,5,2,4,3,6
+Sales,Documentation,Low,4,5,5,2,18
+IT,Testing,Critical,3,2,5,3,28
+Finance,Review,High,1,3,0,4,20
+IT,Maintenance,Low,1,1,0,4,6
+HR,Customer Request,Critical,4,5,3,1,28
+Customer Support,Data Entry,Critical,2,1,3,1,17
+Operations,Testing,Low,1,3,2,1,8
+Marketing,Documentation,Critical,1,2,0,3,10
+HR,Data Entry,Critical,5,5,4,4,2
+HR,Data Entry,High,3,4,2,5,25
+Customer Support,Customer Request,High,2,4,5,3,7
+Finance,Planning,Critical,1,2,0,3,6
+Operations,Maintenance,Low,2,4,4,1,17
+Administration,Development,High,3,3,5,2,6
+HR,Reporting,Critical,3,3,5,5,14
+HR,Review,Medium,5,2,5,2,21
+Customer Support,Approval,High,5,2,5,4,3
+Sales,Reporting,Critical,1,1,2,2,21
+Administration,Data Entry,Low,2,1,1,5,24
+Marketing,Planning,Low,2,5,4,1,9
+Operations,Documentation,Low,4,1,2,5,3
+Administration,Maintenance,Medium,3,3,3,4,5
+IT,Review,Critical,3,1,1,3,15
+Customer Support,Planning,Low,5,4,1,5,7
+Sales,Documentation,Low,4,4,1,5,14
+Operations,Development,High,4,3,3,3,3
+Finance,Approval,Critical,1,5,3,5,10
+Administration,Maintenance,Medium,3,5,5,3,8
+Finance,Maintenance,High,1,4,4,4,16
+Marketing,Data Entry,Medium,2,1,0,4,22
+Marketing,Testing,Critical,4,2,5,2,29
+Sales,Development,Medium,1,4,4,2,11
+Administration,Documentation,Low,2,3,1,1,4
+Sales,Approval,Medium,2,1,2,3,25
+Sales,Development,Medium,5,2,0,2,27
+Marketing,Planning,Critical,2,1,2,3,24
+Sales,Planning,High,4,5,3,5,14
+Marketing,Customer Request,High,5,4,2,5,19
+IT,Documentation,High,3,2,3,4,27
+Sales,Planning,High,4,5,5,2,19
+Customer Support,Documentation,Medium,5,4,0,5,10
+Administration,Planning,Medium,5,4,1,4,9
+HR,Reporting,Low,3,1,2,5,27
+Operations,Documentation,Critical,1,4,4,5,26
+Marketing,Documentation,Low,4,3,1,5,16
+Operations,Approval,Low,1,4,4,2,22
+Customer Support,Data Entry,Low,3,5,5,2,17
+Marketing,Development,Low,4,4,0,2,14
+Finance,Planning,Low,5,3,2,4,25
+Customer Support,Review,Medium,2,5,0,2,15
+Administration,Review,Critical,1,4,0,4,24
+IT,Testing,Low,3,4,4,1,15
+Administration,Approval,Low,2,5,4,2,23
+IT,Maintenance,Medium,4,1,5,3,15
+IT,Review,Low,3,3,1,3,16
+Finance,Planning,Critical,2,5,3,2,21
+HR,Development,Critical,5,1,0,1,17
+HR,Reporting,Medium,1,5,4,3,6
+Operations,Development,Medium,4,2,3,3,25
+Customer Support,Approval,Low,4,3,5,1,30
+Marketing,Testing,Medium,2,3,5,4,18
+Operations,Documentation,High,1,1,3,2,4
+HR,Maintenance,Medium,2,2,0,4,17
+Marketing,Approval,Critical,4,5,0,1,7
+Customer Support,Approval,High,3,3,4,5,30
+Sales,Approval,Low,2,1,5,5,12
+Administration,Documentation,Low,3,3,0,2,28
+Customer Support,Approval,Medium,3,3,0,4,28
+Sales,Planning,Critical,4,4,1,1,18
+Operations,Planning,Critical,4,4,0,4,6
+Operations,Review,Low,3,5,5,1,19
+HR,Documentation,Critical,1,5,0,4,29
+Operations,Customer Request,Medium,4,3,4,1,24
+Customer Support,Testing,Low,3,4,2,1,4
+Operations,Review,High,3,5,4,5,25
+Operations,Development,Medium,5,4,2,2,19
+Operations,Data Entry,Medium,5,2,5,5,23
+Operations,Reporting,Medium,5,1,4,1,7
+Customer Support,Development,Critical,2,2,0,1,24
+IT,Testing,High,5,1,1,3,17
+HR,Planning,Low,5,5,3,2,29
+IT,Development,Medium,3,4,2,1,23
+IT,Approval,Low,4,5,4,1,13
+Operations,Development,Critical,4,1,1,4,15
+Customer Support,Customer Request,Critical,4,5,2,4,2
+IT,Planning,Low,3,4,4,2,15
+IT,Data Entry,Critical,5,2,1,2,18
+Customer Support,Planning,Low,1,2,4,3,15
+Sales,Planning,High,5,3,5,2,11
+Customer Support,Documentation,Low,1,1,3,4,27
+HR,Review,High,5,1,5,2,29
+Sales,Customer Request,Low,3,2,4,2,22
+Marketing,Development,Medium,5,1,0,3,24
+Customer Support,Data Entry,High,2,1,4,5,26
+HR,Customer Request,Critical,4,1,1,3,17
+Operations,Testing,Medium,3,4,4,5,21
+Administration,Data Entry,Medium,2,4,0,1,2
+Customer Support,Data Entry,Critical,3,5,0,3,13
+Administration,Testing,High,2,4,4,1,20
+Sales,Testing,Medium,4,2,5,3,25
+Administration,Testing,Critical,3,4,4,3,15
+Operations,Documentation,Critical,5,5,5,4,19
+Marketing,Approval,High,3,4,3,5,17
+Administration,Maintenance,Low,3,4,2,5,23
+Sales,Testing,Low,1,2,2,2,9
+IT,Approval,Critical,3,5,2,2,10
+Operations,Reporting,Low,1,1,3,3,16
+Marketing,Testing,High,3,5,0,4,27
+Marketing,Customer Request,Medium,2,3,1,2,18
+Administration,Maintenance,Critical,5,1,2,2,18
+Administration,Data Entry,Medium,4,2,4,2,29
+Administration,Development,High,1,1,0,4,16
+Marketing,Customer Request,Low,5,2,1,1,3
+Marketing,Planning,Low,2,4,5,1,28
+Administration,Documentation,Critical,1,3,2,5,21
+Marketing,Data Entry,High,4,3,1,3,26
+HR,Maintenance,Medium,2,3,1,3,11
+HR,Planning,Critical,3,5,4,2,22
+Administration,Development,Critical,3,2,5,5,11
+Sales,Data Entry,High,1,2,2,4,28
+Customer Support,Development,Medium,3,1,1,1,5
+Operations,Planning,High,3,1,3,1,6
+Finance,Review,Medium,3,3,2,4,21
+HR,Approval,High,2,3,3,2,10
+HR,Data Entry,Critical,2,1,5,3,30
+Operations,Reporting,Medium,2,4,2,5,16
+Sales,Customer Request,Medium,5,2,2,1,28
+Finance,Planning,Critical,1,2,4,1,16
+Sales,Development,Critical,2,4,4,5,17
+Administration,Reporting,Critical,2,3,5,3,21
+Marketing,Customer Request,Medium,2,4,1,4,29
+Finance,Approval,Critical,5,1,2,4,29
+Marketing,Data Entry,Critical,1,2,3,4,30
+Administration,Documentation,Medium,3,5,3,3,23
+Customer Support,Review,Low,2,3,3,4,21
+Sales,Planning,Low,1,1,3,5,6
+Finance,Reporting,Medium,3,4,0,3,19
+HR,Data Entry,Medium,2,3,3,2,17
+Customer Support,Development,Low,1,5,4,3,9
+Finance,Reporting,High,2,2,3,3,25
+Sales,Development,Medium,5,4,4,2,10
+HR,Reporting,Critical,3,3,0,2,4
+Marketing,Maintenance,Critical,1,2,3,3,2
+Marketing,Planning,Medium,4,4,4,2,17
+HR,Maintenance,High,2,4,0,1,15
+Sales,Maintenance,Critical,4,5,5,2,3
+Administration,Approval,Critical,3,3,0,4,23
+Marketing,Approval,Low,4,3,3,2,17
+Customer Support,Approval,Low,5,5,3,2,3
+HR,Data Entry,Low,4,4,0,2,7
+Customer Support,Documentation,Low,1,3,4,2,18
+Sales,Planning,High,5,5,5,4,27
+Sales,Reporting,Critical,1,5,4,2,4
+HR,Development,Medium,2,1,0,5,28
+IT,Review,Low,2,1,0,1,23
+IT,Approval,Medium,4,4,3,1,25
+Finance,Development,Medium,4,4,5,3,9
+HR,Planning,High,1,2,3,3,11
+Administration,Customer Request,High,5,3,2,4,15
+IT,Planning,Critical,5,4,2,4,9
+Finance,Planning,Critical,4,2,4,1,14
+Marketing,Testing,Low,5,5,3,1,27
+IT,Testing,Medium,5,4,5,1,17
+Administration,Testing,High,1,1,0,3,21
+Administration,Review,Medium,3,4,0,1,12
+Marketing,Development,Medium,4,1,3,2,11
+Sales,Testing,Critical,2,1,5,5,27
+IT,Review,Critical,3,5,5,2,12
+Operations,Review,Medium,4,5,5,5,29
+Finance,Testing,High,3,2,2,1,7
+Sales,Development,Critical,4,2,1,2,15
+Finance,Customer Request,Critical,5,4,5,4,22
+Marketing,Approval,Medium,4,4,2,1,29
+Sales,Reporting,High,2,2,2,4,17
+IT,Reporting,High,1,5,0,5,27
+Customer Support,Review,Critical,3,2,4,4,25
+Customer Support,Documentation,Medium,1,3,1,5,16
+Sales,Documentation,Critical,1,1,3,5,9
+IT,Customer Request,Critical,5,2,1,5,26
+IT,Testing,Critical,5,1,2,1,30
+Sales,Documentation,Critical,4,2,1,2,17
+HR,Customer Request,Critical,1,3,2,4,11
+Sales,Review,High,4,3,1,2,5
+Operations,Testing,High,3,1,3,5,23
+HR,Customer Request,Critical,2,2,5,4,2
+Customer Support,Approval,High,3,4,2,4,16
+HR,Planning,Medium,5,5,4,1,21
+HR,Review,Low,1,4,0,1,7
+Administration,Planning,Low,2,4,5,4,23
+IT,Data Entry,Low,3,3,4,3,16
+Marketing,Documentation,Critical,5,3,2,1,24
+Marketing,Documentation,Low,3,4,5,4,16
+IT,Data Entry,Critical,4,3,0,2,6
+Operations,Planning,Low,5,5,5,1,17
+Customer Support,Documentation,Low,2,1,2,4,18
+Operations,Customer Request,Critical,5,5,2,5,20
+IT,Maintenance,High,1,1,1,4,10
+Sales,Planning,High,1,5,5,5,5
+IT,Reporting,Critical,4,3,2,5,22
+Marketing,Planning,Medium,2,1,0,1,5
+Finance,Maintenance,Critical,1,2,3,4,8
+Finance,Customer Request,Medium,1,1,4,5,15
+HR,Review,Critical,2,2,1,1,15
+Marketing,Customer Request,Critical,3,5,0,1,7
+Sales,Reporting,High,2,2,4,5,22
+Marketing,Development,Medium,3,3,2,2,23
+Operations,Review,Critical,1,3,2,3,22
+Administration,Data Entry,Medium,5,5,2,5,7
+Operations,Customer Request,Medium,4,4,2,2,21
+HR,Approval,Low,1,2,5,4,15
+Customer Support,Data Entry,Low,5,1,4,4,22
+Operations,Maintenance,Critical,3,4,3,5,12
+Finance,Reporting,High,1,4,4,4,19
+HR,Documentation,Medium,4,1,5,3,7
+IT,Data Entry,Critical,1,4,3,5,20
+Marketing,Customer Request,Medium,5,3,1,4,27
+Customer Support,Planning,Medium,1,3,4,1,3
+Operations,Customer Request,Medium,5,3,1,5,12
+Customer Support,Reporting,High,2,2,3,5,8
+IT,Maintenance,Medium,3,4,1,2,7
+HR,Approval,Low,4,2,3,1,2
+Administration,Maintenance,Critical,3,4,3,3,13
+IT,Customer Request,Critical,2,5,0,5,23
+Marketing,Testing,Medium,3,5,0,1,29
+Customer Support,Maintenance,High,2,1,4,4,6
+Customer Support,Planning,High,4,5,3,1,9
+HR,Development,Critical,3,5,4,5,10
+HR,Review,High,4,4,2,2,18
+Administration,Review,High,2,3,1,5,29
+Administration,Review,High,2,4,5,4,13
+Operations,Planning,Low,1,4,0,5,10
+Sales,Reporting,Low,5,5,3,1,27
+Finance,Development,Medium,5,2,1,3,6
+Administration,Customer Request,High,5,5,0,2,13
+Finance,Customer Request,High,1,5,3,5,30
+Customer Support,Development,Low,5,3,3,3,11
+Customer Support,Reporting,Critical,5,5,4,1,3
+IT,Planning,Critical,3,2,4,3,13
+Sales,Planning,Medium,2,2,1,5,13
+IT,Maintenance,High,5,2,0,1,8
+Finance,Data Entry,Critical,5,5,1,1,22
+Marketing,Data Entry,High,4,2,3,5,28
+HR,Reporting,High,2,1,4,5,15
+HR,Data Entry,Medium,5,1,0,2,29
+Customer Support,Customer Request,Critical,2,1,0,5,2
+Customer Support,Development,Medium,3,3,2,5,24
+Finance,Documentation,Medium,3,3,2,2,4
+IT,Data Entry,Critical,2,2,0,3,8
+Sales,Review,Medium,4,2,1,5,18
+Sales,Maintenance,High,5,5,3,3,21
+Administration,Documentation,High,2,1,4,3,10
+Finance,Development,Medium,4,1,3,4,11
+Sales,Planning,Critical,1,2,0,3,28
+HR,Planning,Critical,3,5,4,3,15
+Marketing,Approval,Critical,3,4,0,2,19
+Customer Support,Development,Medium,3,4,2,3,17
+Sales,Approval,Critical,3,2,0,4,10
+HR,Data Entry,High,4,5,1,3,11
+Administration,Data Entry,High,4,5,3,2,11
+Marketing,Testing,High,4,4,0,5,15
+Marketing,Maintenance,Medium,5,5,3,4,17
+HR,Documentation,Critical,4,4,5,3,4
+Finance,Review,Medium,5,2,1,3,26
+Customer Support,Maintenance,Medium,5,4,0,3,30
+Marketing,Development,Low,5,5,2,3,30
+Operations,Customer Request,High,3,2,5,1,18
+Finance,Documentation,Low,5,1,0,1,25
+Operations,Reporting,Medium,2,5,5,3,20
+IT,Testing,Critical,5,2,5,1,19
+HR,Development,Medium,4,1,1,3,28
+IT,Customer Request,Medium,3,2,2,5,8
+Sales,Documentation,Low,4,1,5,4,14
+Operations,Approval,Critical,3,3,0,2,12
+Marketing,Data Entry,High,3,5,2,3,15
+Marketing,Development,High,4,2,4,2,24
+Sales,Planning,Medium,2,5,2,2,9
+Finance,Data Entry,Critical,3,1,3,3,22
+Marketing,Review,Low,3,5,1,4,15
+Sales,Reporting,Medium,1,2,2,3,14
+HR,Reporting,Low,2,1,1,1,24
+Administration,Approval,Critical,3,2,1,3,15
+Customer Support,Development,Critical,5,2,4,1,2
+IT,Review,Low,5,5,0,4,3
+Marketing,Maintenance,High,5,4,5,5,30
+HR,Reporting,Medium,5,4,4,1,12
+Customer Support,Customer Request,Critical,3,1,1,5,5
+Marketing,Approval,High,5,5,3,3,12
+Customer Support,Maintenance,High,1,1,4,1,29
+Administration,Customer Request,High,1,4,3,3,29
+Marketing,Planning,Medium,1,5,3,1,12
+Customer Support,Testing,High,5,3,4,2,17
+Marketing,Approval,Critical,4,5,0,2,9
+Customer Support,Review,Critical,4,4,3,4,30
+Sales,Planning,Critical,4,2,5,3,6
+Marketing,Data Entry,High,4,3,3,3,17
+Customer Support,Data Entry,Critical,5,4,1,1,28
+Finance,Review,Medium,1,1,3,3,24
+Customer Support,Review,Medium,1,2,2,2,9
+HR,Testing,High,5,4,2,2,6
+Administration,Approval,Low,1,2,0,3,8
+Administration,Approval,Low,3,3,2,4,2
+Finance,Data Entry,High,4,1,1,5,16
+Operations,Testing,Critical,5,3,2,2,24
+HR,Maintenance,High,2,3,5,5,17
+IT,Review,High,4,1,1,1,23
+Administration,Documentation,Medium,4,2,1,2,27
+Administration,Approval,Medium,4,2,5,2,12
+Sales,Testing,High,1,1,0,5,15
+Sales,Documentation,Low,4,5,1,5,21
+IT,Reporting,Critical,3,3,5,5,3
+Administration,Development,Critical,5,1,4,2,10
+Administration,Documentation,Critical,3,4,2,2,29
+Marketing,Review,High,4,4,0,3,5
+Operations,Maintenance,High,1,2,5,4,23
+Operations,Documentation,Medium,2,5,1,4,4
+Operations,Review,Medium,2,2,4,3,2
+Finance,Reporting,Low,2,1,1,2,16
+Marketing,Approval,Low,4,1,1,2,28
+Operations,Planning,Low,2,3,3,4,12
+Marketing,Review,Low,1,4,2,5,5
+Marketing,Customer Request,High,3,4,0,1,28
+IT,Testing,Medium,3,3,5,2,12
+IT,Reporting,Low,3,2,0,4,11
+Sales,Reporting,High,3,1,3,2,7
+Operations,Planning,Low,1,5,5,2,24
+Customer Support,Approval,Critical,1,4,5,1,12
+IT,Maintenance,Critical,1,3,4,5,7
+Marketing,Maintenance,Medium,2,4,2,5,21
+Finance,Testing,Medium,4,5,0,3,15
+IT,Planning,High,3,3,3,3,24
+HR,Maintenance,Medium,4,4,1,3,9
+Sales,Customer Request,Medium,2,3,4,3,13
+Marketing,Customer Request,Low,3,2,2,2,13
+Operations,Planning,High,3,2,4,5,9
+IT,Maintenance,Critical,1,4,5,5,11
+Finance,Testing,High,3,2,3,2,3
+HR,Testing,Low,1,4,4,3,12
+Administration,Maintenance,Critical,2,5,0,2,20
+Customer Support,Approval,Critical,5,1,5,1,18
+IT,Reporting,Low,1,5,4,3,17
+HR,Data Entry,Critical,1,2,2,3,14
+Operations,Reporting,High,2,1,0,3,7
+Operations,Data Entry,High,2,5,1,3,19
+Marketing,Testing,Medium,2,3,3,1,23
+Operations,Development,Low,5,2,2,5,24
+Customer Support,Planning,Critical,1,2,3,4,21
+HR,Review,High,1,5,0,1,8
+Customer Support,Reporting,Low,1,3,2,4,2
+Marketing,Approval,High,5,1,3,4,20
+HR,Development,Critical,4,4,0,5,4
+HR,Data Entry,Medium,3,5,3,4,27
+Marketing,Documentation,High,4,4,5,3,14
+Operations,Data Entry,Medium,5,4,2,3,27
+Customer Support,Planning,Critical,5,2,3,1,28
+IT,Review,Critical,4,2,1,1,14
+Operations,Development,Medium,5,5,4,3,24
+Finance,Testing,Low,2,2,2,2,12
+IT,Documentation,Critical,1,1,4,2,24
+Sales,Data Entry,Medium,3,4,5,5,24
+Sales,Testing,Critical,3,5,0,2,27
+HR,Customer Request,High,2,1,0,4,4
+Marketing,Planning,Medium,2,3,2,3,13
+Sales,Maintenance,Medium,5,4,4,5,27
+Marketing,Data Entry,Medium,2,2,3,1,25
+IT,Planning,High,2,1,5,4,7
+Marketing,Documentation,Low,2,2,1,1,14
+IT,Documentation,Critical,2,2,3,4,15
+Finance,Data Entry,Critical,4,3,4,3,26
+Sales,Testing,Low,4,2,4,5,29
+Customer Support,Approval,Medium,2,1,3,2,25
+Finance,Maintenance,Critical,3,4,4,5,21
+Administration,Reporting,Low,1,4,1,2,17
+Customer Support,Review,High,5,2,2,3,10
+Sales,Testing,Critical,5,1,3,1,11
+Sales,Development,Critical,3,2,2,1,27
+Customer Support,Maintenance,Medium,5,5,1,1,13
+Administration,Documentation,Critical,5,1,1,2,28
+IT,Development,Medium,5,3,4,4,15
+Customer Support,Development,Critical,4,1,3,3,13
+Customer Support,Review,Medium,4,4,3,4,8
+Sales,Customer Request,Medium,3,1,1,4,7
+Administration,Maintenance,High,3,5,4,5,27
+Operations,Customer Request,Low,3,2,2,1,7
+Administration,Testing,High,5,5,1,5,28
+Finance,Approval,Low,4,1,3,3,4
+Sales,Approval,Low,4,2,2,5,26
+Marketing,Maintenance,Critical,2,3,2,2,9
+IT,Data Entry,High,4,1,2,3,16
+Customer Support,Reporting,High,4,4,0,1,25
+HR,Planning,Critical,5,2,0,4,28
+Finance,Review,High,2,4,3,5,19
+Administration,Approval,Critical,2,4,5,2,23
+Marketing,Customer Request,High,1,3,5,2,17
+Finance,Testing,High,2,2,1,3,26
+IT,Development,Medium,1,4,5,5,16
+Customer Support,Review,Low,4,3,3,2,12
+IT,Development,High,1,1,2,3,11
+Customer Support,Planning,Low,1,4,5,4,13
+Customer Support,Documentation,Critical,1,3,2,2,5
+Operations,Customer Request,High,5,2,0,2,10
+HR,Planning,Medium,5,1,0,5,16
+HR,Reporting,Medium,2,3,1,1,8
+HR,Testing,Critical,3,1,3,4,17
+Administration,Documentation,Low,1,2,1,4,14
+Operations,Review,High,1,2,0,4,21
+Customer Support,Approval,Critical,5,1,0,3,14
+Administration,Review,Low,1,1,5,5,16
+Administration,Data Entry,Low,4,2,0,5,16
+IT,Testing,Low,3,5,2,4,11
+IT,Reporting,Low,5,1,2,1,8
+Operations,Data Entry,Medium,3,2,1,1,28
+Operations,Development,Critical,5,4,2,3,29
+IT,Documentation,Medium,1,4,1,3,25
+Finance,Customer Request,High,2,4,3,2,18
+IT,Testing,Low,4,5,0,4,30
+HR,Review,Medium,3,3,5,5,3
+Customer Support,Review,Low,2,5,0,1,2
+Marketing,Documentation,Medium,3,4,3,5,11
+HR,Testing,Medium,4,5,4,2,17
+Operations,Testing,Medium,1,5,5,4,2
+HR,Data Entry,Critical,1,5,5,5,14
+Finance,Customer Request,High,2,2,3,1,2
+Marketing,Review,Medium,4,1,5,3,2
+Operations,Customer Request,Low,1,4,0,4,10
+Sales,Documentation,Low,2,2,3,2,20
+Marketing,Planning,Medium,5,1,2,5,15
+Finance,Planning,Critical,3,4,5,2,19
+Customer Support,Review,Critical,1,5,1,1,4
+IT,Reporting,Critical,2,4,2,4,13
+Customer Support,Planning,Critical,3,2,3,3,29
+IT,Maintenance,High,2,4,5,1,24
+HR,Maintenance,Medium,2,2,1,4,4
+HR,Planning,High,1,1,0,5,10
+Administration,Data Entry,Medium,4,3,1,5,19
+Administration,Customer Request,Medium,5,1,1,4,6
+Customer Support,Customer Request,Low,2,4,3,2,5
+Customer Support,Review,Critical,4,1,2,2,23
+Administration,Review,Critical,3,3,0,1,10
+Finance,Review,High,5,1,5,5,10
+Marketing,Customer Request,Low,5,4,2,1,7
+Sales,Reporting,Medium,2,4,3,4,6
+HR,Approval,High,4,5,5,1,29
+Finance,Planning,High,1,2,4,3,9
+HR,Testing,Low,2,2,4,4,26
+Administration,Documentation,High,5,5,2,5,19
+Administration,Testing,Low,5,1,5,5,25
+HR,Reporting,High,5,2,5,5,8
+Administration,Documentation,Low,1,3,4,1,13
+Sales,Documentation,High,1,5,1,4,2
+HR,Testing,Critical,2,4,0,1,23
+Administration,Reporting,Medium,2,3,2,2,15
+Operations,Testing,Critical,1,2,3,2,30
+Administration,Review,Low,1,3,1,4,7
+Operations,Approval,Low,1,4,3,5,11
+Customer Support,Planning,Critical,2,5,1,2,28
+IT,Testing,Medium,2,2,4,3,12
+Administration,Planning,High,4,4,5,1,4
+Finance,Approval,Low,2,2,2,5,22
+Sales,Maintenance,Critical,2,2,3,5,13
+HR,Development,Low,1,3,0,2,8
+Customer Support,Testing,High,1,1,2,4,26
+Operations,Data Entry,Critical,2,5,4,2,18
+Administration,Review,Medium,2,1,1,2,2
+Sales,Data Entry,High,5,4,3,3,26
+Administration,Development,Low,5,4,2,3,28
+Administration,Review,Medium,5,1,1,1,23
+Marketing,Data Entry,Critical,1,2,5,3,26
+Administration,Reporting,Low,3,3,3,3,22
+Finance,Testing,High,4,4,0,3,15
+HR,Documentation,Medium,1,4,2,5,4
+Customer Support,Approval,Low,4,3,2,5,5
+HR,Development,Critical,1,3,4,4,17
+Administration,Documentation,Low,2,1,2,4,16
+Administration,Reporting,Critical,1,2,2,1,21
+Finance,Data Entry,Low,2,5,2,4,22
+HR,Approval,High,2,4,1,3,15
+Customer Support,Data Entry,Low,1,2,1,1,30
+Administration,Planning,High,5,1,2,5,18
+Administration,Review,Low,4,5,3,2,26
+Finance,Testing,High,1,4,5,5,28
+Marketing,Review,Low,4,1,3,3,23
+Marketing,Maintenance,High,5,4,3,3,14
+Administration,Maintenance,Medium,2,5,5,3,11
+Finance,Data Entry,Low,5,4,1,1,26
+Marketing,Approval,Critical,1,4,2,5,10
+IT,Maintenance,Critical,1,5,1,4,10
+IT,Customer Request,High,1,2,5,1,20
+Marketing,Data Entry,Medium,4,3,4,1,27
+HR,Review,Medium,4,5,4,1,3
+Sales,Reporting,Low,4,1,5,2,12
+Operations,Planning,Critical,4,1,5,5,17
+HR,Customer Request,High,1,4,0,2,13
+Sales,Maintenance,High,4,5,3,2,16
+HR,Approval,High,2,5,5,5,3
+Sales,Reporting,Critical,1,5,0,5,6
+Finance,Reporting,Low,3,1,0,1,5
+HR,Customer Request,High,3,1,2,5,22
+HR,Documentation,Medium,2,3,1,5,25
