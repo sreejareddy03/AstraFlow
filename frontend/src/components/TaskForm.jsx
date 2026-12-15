@@ -6,8 +6,9 @@ function TaskForm({ onAddTask, onClose }) {
   const [formData, setFormData] = useState({
     title: '',
     description: '',
+    owner: '',
     priority: 'Medium',
-    dueDate: '',
+    deadline: '',
     status: 'Pending',
   });
 
@@ -36,8 +37,9 @@ function TaskForm({ onAddTask, onClose }) {
     setFormData({
       title: '',
       description: '',
+      owner: '',
       priority: 'Medium',
-      dueDate: '',
+      deadline: '',
       status: 'Pending',
     });
 
@@ -83,6 +85,17 @@ function TaskForm({ onAddTask, onClose }) {
           </div>
 
           <div className="form-group">
+            <label>Assigned To</label>
+            <input
+              type="text"
+              name="owner"
+              placeholder="Enter team member name"
+              value={formData.owner}
+              onChange={handleChange}
+            />
+          </div>
+
+          <div className="form-group">
             <label>Priority</label>
             <select
               name="priority"
@@ -96,11 +109,11 @@ function TaskForm({ onAddTask, onClose }) {
           </div>
 
           <div className="form-group">
-            <label>Due Date</label>
+            <label>Deadline</label>
             <input
               type="date"
-              name="dueDate"
-              value={formData.dueDate}
+              name="deadline"
+              value={formData.deadline}
               onChange={handleChange}
             />
           </div>
