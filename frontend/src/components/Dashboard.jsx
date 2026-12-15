@@ -15,8 +15,14 @@ import {
   CartesianGrid,
   Tooltip,
 } from 'recharts';
+import TaskList from './TaskList';
 
-function Dashboard({ tasks = [], onCreateTask }) {
+function Dashboard({
+  tasks = [],
+  onStatusChange,
+  onDelete,
+  onEdit,
+}) {
   const totalTasks = tasks.length;
 
   const completedTasks = tasks.filter(
@@ -31,51 +37,26 @@ function Dashboard({ tasks = [], onCreateTask }) {
     (task) => task.status === 'In Progress'
   ).length;
 
+  const delayedTasks = tasks.filter(
+    (task) => task.status === 'Delayed'
+  ).length;
+
+  const stats = [
+    { title: 'Total Tasks', value: totalTasks, icon: ListTodo },
+    { title: 'Completed Tasks', value: completedTasks, icon: CheckCircle2 },
+    { title: 'Pending Tasks', value: pendingTasks, icon: Clock },
+    { title: 'In Progress', value: inProgressTasks, icon: AlertCircle },
+  ];
+
   const chartData = [
     { name: 'Pending', tasks: pendingTasks },
     { name: 'In Progress', tasks: inProgressTasks },
     { name: 'Completed', tasks: completedTasks },
-  ];
-
-  const stats = [
-    {
-      title: 'Total Tasks',
-      value: totalTasks,
-      icon: ListTodo,
-    },
-    {
-      title: 'Completed Tasks',
-      value: completedTasks,
-      icon: CheckCircle2,
-    },
-    {
-      title: 'Pending Tasks',
-      value: pendingTasks,
-      icon: Clock,
-    },
-    {
-      title: 'In Progress',
-      value: inProgressTasks,
-      icon: AlertCircle,
-    },
+    { name: 'Delayed', tasks: delayedTasks },
   ];
 
   return (
     <div>
-      <div className="page-heading">
-        <div>
-          <h1>Dashboard</h1>
-          <p>Overview of your workflow and task performance.</p>
-        </div>
-
-        <button
-          className="primary-button"
-          onClick={onCreateTask}
-        >
-          + Create Task
-        </button>
-      </div>
-
       <div className="stats-grid">
         {stats.map((stat) => {
           const Icon = stat.icon;
@@ -98,8 +79,10 @@ function Dashboard({ tasks = [], onCreateTask }) {
 
       <div className="panel">
         <div className="panel-heading">
-          <h3>Task Status Overview</h3>
-          <span>Current statistics</span>
+          <div>
+            <h3>Task Status Overview</h3>
+            <p>Current workflow statistics</p>
+          </div>
         </div>
 
         <div className="chart-container">
@@ -108,14 +91,7 @@ function Dashboard({ tasks = [], onCreateTask }) {
               <CartesianGrid strokeDasharray="3 3" stroke="#29354d" />
               <XAxis dataKey="name" stroke="#8996ad" />
               <YAxis allowDecimals={false} stroke="#8996ad" />
-              <Tooltip
-                contentStyle={{
-                  background: '#111a2b',
-                  border: '1px solid #29354d',
-                  borderRadius: '8px',
-                  color: '#fff',
-                }}
-              />
+              <Tooltip />
               <Bar
                 dataKey="tasks"
                 fill="#8170f5"
@@ -125,6 +101,13 @@ function Dashboard({ tasks = [], onCreateTask }) {
           </ResponsiveContainer>
         </div>
       </div>
+
+      <TaskList
+        tasks={tasks.slice(0, 5)}
+        onStatusChange={onStatusChange}
+        onDelete={onDelete}
+        onEdit={onEdit}
+      />
     </div>
   );
 }
